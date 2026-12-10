@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-paper: #FFFDF9;
+  --color-ink: #1F2430;
+  --color-rose: #EC4899;
+  --color-lavender: #8B5CF6;
+  --color-butter: #F59E0B;
+  --color-mint: #10B981;
+  --color-sky: #3B82F6;
+
+  --font-display: var(--font-comfortaa), var(--font-nunito), system-ui, sans-serif;
+  --font-sans: var(--font-nunito), -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #FFFDF9;
+  color: #1F2430;
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background-color: #FFFDF9;
+  color: #1F2430;
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a {
+  touch-action: manipulation;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+}
+
+::selection {
+  background-color: #FBCFE8;
+  color: #1F2430;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Tactile bullet-journal dot-grid paper background */
+.dot-grid-paper {
+  background-color: #FFFDF9;
+  background-image: radial-gradient(rgba(139, 92, 246, 0.16) 1.15px, transparent 1.15px);
+  background-size: 22px 22px;
+}
+
+/* Soft die-cut sticker card look */
+.sticker-card {
+  background: #FFFFFF;
+  border: 2px solid #EFE7F6;
+  box-shadow: 0 10px 26px -14px rgba(139, 92, 246, 0.22);
+  transition: transform 0.24s ease, box-shadow 0.24s ease, border-color 0.24s ease;
+}
+
+.sticker-card:hover {
+  transform: translateY(-3px);
+  border-color: #F472B6;
+  box-shadow: 0 18px 34px -14px rgba(236, 72, 153, 0.26);
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
