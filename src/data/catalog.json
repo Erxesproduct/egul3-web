@@ -1,0 +1,3489 @@
+{
+  "importedAt": "2026-12-10T09:41:18.922Z",
+  "sourceDomain": "egul3.com",
+  "sourceShopId": 2082,
+  "shop": {
+    "name": "EGUL3 Creative Studio®",
+    "shortName": "EGUL3",
+    "taglineMn": "☁️ Өнгөлөг, урмын үгстэй хөөрхөн бүтээгдэхүүнүүд | Леттерингийн сургалтууд 🌸",
+    "description": "☁️Өнгөлөг, урмын үгстэй хөөрхөн бүтээгдэхүүнүүд | Леттерингийн сургалтууд🌸\nEGUL3 Creative Studio®",
+    "logo": "/images/egul3-logo.jpg",
+    "remoteLogo": "https://cdn.zochil.shop/d67e3310-f8f4-4c26-9232-65cf4689fe1d.jpg",
+    "phone": "86268525",
+    "email": "info@egul3.com",
+    "address": "✨Цахим Дэлгүүр✨\n🌸Contact us: IG/egul3",
+    "instagramUrl": "https://www.instagram.com/egul3",
+    "facebookUrl": "https://www.facebook.com/EGUL3N",
+    "youtubeChannelUrl": "https://www.youtube.com/channel/UCfZBaZz6nXLdHxdg_aWkLLA",
+    "paymentPolicy": "💵Та төлбөрөө 100% бүрэн төлснөөр таны захиалга баталгааждаг. Та QPAY дэмждэг бүх банкаар төлбөрөө төлөх боломжтой. Төлбөр төлөхдөө QPAY сонголт дээр дарсны дараа \"Төлбөр төлөх\" товч дээр дарна уу.",
+    "deliveryPolicy": "🚚Төлбөр: УБ хот дотор болон орон нутаг руу 8000₮\n⏰Хүргэгдэх хугацаа: УБ хот дотор 48-72 цагт хүргэлтийн компаниар, орон нутаг бол захиалгыг бэлдээд унаанд 72 цагийн дотор унаанд тавьж өгнө.",
+    "termsOfService": "✅Та төлбөрөө бүрэн төлснөөр захиалга тань баталгаажиж хүргэлтэнд бэлтгэгдэж эхэлнэ.\n⏰Хүргэгдэх хугацаа: УБ хот дотор 72 цаг, орон нутаг руу захиалгыг бэлдээд 72 цаг дотор унаанд тавьж өгнө. \n⚠️Захиалгаар хийгддэг бүтээгдэхүүн захиалсан бол тухайн бүтээгдэхүүн бэлэн болсны дараа хүргэлтэнд гарахыг анхаарна уу.",
+    "deliveryProvider": "Буухиа Элч",
+    "deliveryFeeMnt": 8000,
+    "freeDeliveryThresholdMnt": 120000,
+    "hasQpayReference": true
+  },
+  "youtubeVideos": [
+    {
+      "videoId": "3vEWahRq2XM",
+      "title": "Learn to Hand Lettering with Cengdukei - EGUL3 Online Course",
+      "publishedAt": "2021-12-12T13:21:29+00:00",
+      "views": 1652,
+      "description": "🔥АНАЛОГ ЛЕТТЕРИНГИЙН ЦАХИМ СУРГАЛ🔥\n✒️Хүссэн газраасаа ЛЕТТЕРИНГ сурцгаая!🖋\n\n❤️СУРГАЛТЫН МАТЕРИАЛАА ХҮЛЭЭЖ АВААД ШУУД ХИЧЭЭЛЭЭ ҮЗЭЖ БОЛНО❤️\n\n⭐️ Чиглүүлэгч багштай танилцах нь: @cengdukei\n\n🟡 ОНЛАЙН СУРГАЛТАНД ДАРААХ ЗҮЙЛС БАГТСАН БОЛНО. ҮҮНД,\n- 11 багц ви",
+      "thumbnailUrl": "https://i.ytimg.com/vi/3vEWahRq2XM/hqdefault.jpg",
+      "watchUrl": "https://www.youtube.com/watch?v=3vEWahRq2XM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/3vEWahRq2XM",
+      "linkedProductId": 166797,
+      "tagMn": "Леттеринг сургалт"
+    },
+    {
+      "videoId": "wzFnk8QK7iI",
+      "title": "Learn to iPad Lettering with Cengdukei - EGUL3 Online Course",
+      "publishedAt": "2021-10-07T14:29:43+00:00",
+      "views": 160,
+      "description": "🟡LEARN TO iPAD LETTERING WITH CENGDUKEI🟡\nДижитал леттерингийн анхан шатны суурь техникүүдийг ЦАХИМААР сурах боломжтой боллоо💛\nПрактик зааварчилгаан дээр суурьласан, олон олон FREEBIES-тай цахим сургалтандаа бүртгүүлээрэй!\n\nЧиглүүлэгч багштай танилцах нь: @",
+      "thumbnailUrl": "https://i.ytimg.com/vi/wzFnk8QK7iI/hqdefault.jpg",
+      "watchUrl": "https://www.youtube.com/watch?v=wzFnk8QK7iI",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/wzFnk8QK7iI",
+      "linkedProductId": 143872,
+      "tagMn": "iPad Леттеринг"
+    },
+    {
+      "videoId": "RyOu0ZWWP8M",
+      "title": "Чи надад жаргал... - Lettering Practice",
+      "publishedAt": "2021-03-23T07:53:44+00:00",
+      "views": 1745,
+      "description": "🌸ЛЕТТЕРИНГИЙН ЦАХИМ СУРГАЛТ🌸\nБүртгэл, мэдээлэл: www.linktr.ee/egul3\n#egul3lettering",
+      "thumbnailUrl": "https://i.ytimg.com/vi/RyOu0ZWWP8M/hqdefault.jpg",
+      "watchUrl": "https://www.youtube.com/watch?v=RyOu0ZWWP8M",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/RyOu0ZWWP8M",
+      "linkedProductId": 546766,
+      "tagMn": "Бийрэн дасгал"
+    }
+  ],
+  "categories": [
+    {
+      "id": 211082,
+      "name": "🎄ШИНЭ ЖИЛ🥳",
+      "parentId": null,
+      "image": "https://cdn.zochil.shop/2ff46335-abe7-4203-b19a-a09a1f4eaa7a_t500.jpg",
+      "isFeatured": true,
+      "children": []
+    },
+    {
+      "id": 16464,
+      "name": "✒️LETTERING✍🏻",
+      "parentId": null,
+      "image": null,
+      "isFeatured": false,
+      "children": [
+        {
+          "id": 62375,
+          "name": "📚Сургалтууд🧑🏻‍🏫",
+          "parentId": 16464,
+          "image": "https://cdn.zochil.shop/6fabf94a-5739-4f50-88b6-29833b730959_t500.jpg",
+          "isFeatured": true,
+          "children": []
+        },
+        {
+          "id": 16474,
+          "name": "✒️Бийрэн үзэг🖌",
+          "parentId": 16464,
+          "image": null,
+          "isFeatured": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": 16463,
+      "name": "📒ДЭВТЭР📒",
+      "parentId": null,
+      "image": "https://cdn.zochil.shop/582ba5b5-11b0-457e-919e-b957b30ab449_t500.jpg",
+      "isFeatured": false,
+      "children": [
+        {
+          "id": 81568,
+          "name": "А5 дэвтрүүд",
+          "parentId": 16463,
+          "image": "https://cdn.zochil.shop/6c7b16a4-c614-4f35-a097-38b76edb2567_t500.jpg",
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 77328,
+          "name": "Нэртэй захиалгын дэвтэр",
+          "parentId": 16463,
+          "image": null,
+          "isFeatured": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": 16462,
+      "name": "❤️СТИКЕР😍",
+      "parentId": null,
+      "image": "https://cdn.zochil.shop/3444e9b1-a92f-4e66-ba39-609bc2e586eb_t500.jpg",
+      "isFeatured": true,
+      "children": [
+        {
+          "id": 16470,
+          "name": "Стикер хуудсууд",
+          "parentId": 16462,
+          "image": "https://cdn.zochil.shop/605cf683-dd5e-4f13-850c-b2633b390c66_t500.jpg",
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 16468,
+          "name": "Стикер багцууд",
+          "parentId": 16462,
+          "image": "https://cdn.zochil.shop/afefc8f4-26d1-43ae-8463-3c924262886e_t500.jpg",
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 135974,
+          "name": "Дан стикерүүд",
+          "parentId": 16462,
+          "image": null,
+          "isFeatured": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": 16460,
+      "name": "🎈СУВИНЕР💌",
+      "parentId": null,
+      "image": null,
+      "isFeatured": false,
+      "children": [
+        {
+          "id": 335436,
+          "name": "🟠BlindBox | Popmart♥️",
+          "parentId": 16460,
+          "image": "https://cdn.zochil.shop/76f8b958-6ab9-4954-b8f5-d4b68e21b52a_t500.jpg",
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 72162,
+          "name": "💟Леттерингтэй жаазнууд🖼️",
+          "parentId": 16460,
+          "image": "https://cdn.zochil.shop/f1ad1b76-3a9d-4f6d-81b8-cf457c08963f_t500.jpg",
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 72161,
+          "name": "🎉Бэлэг ба бусад🎁",
+          "parentId": 16460,
+          "image": null,
+          "isFeatured": false,
+          "children": [
+            {
+              "id": 287959,
+              "name": "Бэлгийн карт",
+              "parentId": 72161,
+              "image": null,
+              "isFeatured": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 89209,
+          "name": "🎀CUTE ACCESSORIES👛",
+          "parentId": 16460,
+          "image": null,
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 62500,
+          "name": "📮Мэндчилгээ & Ил захидлууд💌",
+          "parentId": 16460,
+          "image": null,
+          "isFeatured": false,
+          "children": [
+            {
+              "id": 62503,
+              "name": "Мэндчилгээний картууд",
+              "parentId": 62500,
+              "image": null,
+              "isFeatured": false,
+              "children": []
+            },
+            {
+              "id": 62502,
+              "name": "Ил захидлууд",
+              "parentId": 62500,
+              "image": "https://cdn.zochil.shop/22fc4a87-2882-4940-a97a-6aaf088ee73a_t500.jpg",
+              "isFeatured": false,
+              "children": []
+            },
+            {
+              "id": 93493,
+              "name": "Захианы дугтуйнууд",
+              "parentId": 62500,
+              "image": null,
+              "isFeatured": false,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 113837,
+      "name": "🛒ЗАХИАЛГА🛍️",
+      "parentId": null,
+      "image": null,
+      "isFeatured": false,
+      "children": [
+        {
+          "id": 113839,
+          "name": "🛍️Захиалгын дэвтэр📒",
+          "parentId": 113837,
+          "image": null,
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 113838,
+          "name": "🛍️Захиалгын стикер🔖",
+          "parentId": 113837,
+          "image": "https://cdn.zochil.shop/33b4e9c9-b710-46c3-83fe-6b74d0199439_t500.jpg",
+          "isFeatured": true,
+          "children": []
+        },
+        {
+          "id": 252161,
+          "name": "🛍️Гэрэл зураг хэвлүүлэх📸",
+          "parentId": 113837,
+          "image": null,
+          "isFeatured": false,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "bestsellerIds": [
+    132518,
+    65356,
+    166797,
+    143872,
+    710607,
+    511932,
+    546766,
+    275660
+  ],
+  "products": [
+    {
+      "id": 1008197,
+      "slug": "sanaagaa-bodit-bolgo-nertei-devter-1008197",
+      "name": "Санаагаа Бодит Болго | Нэртэй дэвтэр",
+      "sku": "EG3-1008197",
+      "categoryId": 77328,
+      "categoryIds": [
+        77328,
+        113839,
+        113837,
+        16463,
+        113837,
+        16463,
+        113837
+      ],
+      "rootCategoryId": 16463,
+      "rootCategoryIds": [
+        16463,
+        113837
+      ],
+      "categoryName": "Нэртэй захиалгын дэвтэр",
+      "vibeKey": "notebooks",
+      "price": 12500,
+      "salePrice": 10500,
+      "discountPercent": 16,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/6547b999-e23c-49f3-a4b9-87c5dacffb1d.jpg",
+        "https://cdn.zochil.shop/f0c4425e-a343-4d00-8ef0-00d6abfe521a.jpg",
+        "https://cdn.zochil.shop/cf8b44d1-6149-4381-b7b6-db3c2bcd32b9.jpg",
+        "https://cdn.zochil.shop/5a999a57-7351-4c58-b518-131de4d70f96.jpg",
+        "https://cdn.zochil.shop/2c1f4b01-6daa-4e82-9435-41b7128e988a.jpg",
+        "https://cdn.zochil.shop/dbcb4005-a423-4866-b14a-622ebdb527dc.jpg",
+        "https://cdn.zochil.shop/72c597ed-081f-49b9-8390-6f9d5e2dcd23.jpg"
+      ],
+      "shortDescription": "🌟Санаагаа бодит болго🌟 дэвтэр дээрээ захиалгаар өөрийн нэрийг гоёор бичүүлэн аваарай 🌸❤🖍🗒\nЗахиалгын дэвтэр нь\n🖊 72 нүүртэй 💥\n🖊 20 төрлийн өнгөлөг хавтаснаас сонгох боломжтой 🌸\n🖊 2026 оны цаглавартай ⏰\n🖊 Мэдээж өөрийн нэрийг хүссэн үсгээрээ гоёор бичүүлж авах боломжтой ❤\n🔥Дэвтрийн онцлог🔥\n🗒 Дэвтрийн дотор: Цэгтэй, цулгай хосолсон\n🗒 Бүх төрлийн үсгээр саадгүй бичиж болно 🖊\n🗒 Төрөл бүрийн тэмдэглэл, ялангуяа Bullet Journal хөтөлдөг хүмүүсийн сайн найз байх болно ❤",
+      "description": "📙ЗАХИАЛГА ӨГӨХ ЗААВАР📙\n\nОнцгой Нэртэй Дэвтэр захиалахдаа,\n1. Та хавтасны дугаараа сонгоод \"Захиалах\" товч дээр дарна. Хэрэв олон нэр дээр олон дэвтэр захиалах бол хавтасны дугаараа сонгоод \"Сагслах\" товч дээр дарна.\nЖич: Хавтасны тоон дээр дарахад бүтээгдэхүүний зураг хавтасны зургаар автоматаар солигдоно\n2. \"Төлбөр төлөх\" товч дээр дарна.\n3. Нэр, хаяг, утасны дугаараа оруулаарай. Хүргэлтийн бүсээ сонгохдоо, та захиалгаа хүргэлтээр авах бол \"Энгийн хүргэлт\" 8000₮\n4. \"Нэмэлт мэдээлэл\" хэсэгт захиалгаар бичүүлэх \"НЭРЭЭ\" бичнэ. Хэрэв олон нэр дээр дэвтэр захиалсан бол \"Нэр+Хавтасны дугаар\" гэж бичээрэй. Жишээ нь, Оюумаа+3, Сэргэлэн+18 гэх мэт.\n4. Нэмэлт мэдээллээ сайтар шалгаад, \"Хүргэлтийн нөхцөл\", \"Төлбөрийн мэдээлэл\" уншаад \"Үргэлжлүүлэх\" товч дээр дарж \"Qpay\" гэдгийг сонгоод \"Төлбөр төлөх\" гэж дараад төлбөрөө төлснөөр захиалга баталгаажна.",
+      "options": [],
+      "isFeatured": true,
+      "isCourse": false,
+      "isCustomOrder": true,
+      "isOnSale": true,
+      "verifiedOrderCount": 0,
+      "createdAt": "2026-12-01T02:41:39.439Z",
+      "updatedAt": "2026-12-07T13:41:27.538Z"
+    },
+    {
+      "id": 1003677,
+      "slug": "dulaakhan-shine-jil-stiker-khuudas-1003677",
+      "name": "🤗Дулаахан Шинэ Жил🎄стикер хуудас",
+      "sku": "EG3-1003677",
+      "categoryId": 211082,
+      "categoryIds": [
+        211082,
+        16470,
+        16462
+      ],
+      "rootCategoryId": 211082,
+      "rootCategoryIds": [
+        211082,
+        16462
+      ],
+      "categoryName": "🎄ШИНЭ ЖИЛ🥳",
+      "vibeKey": "stickers",
+      "price": 8000,
+      "salePrice": 6400,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/c58466d2-ea2b-4ac2-9d66-2d70ae6a6920.jpg"
+      ],
+      "shortDescription": "🎄Үг, зургаас стикерээс бүрдэх Леттеринг стикер хуудас✨\n🎄Гадаргууны бүрэлттэй\n🎄Шууд хуулаад наах зориулттай\n🎄Бүх гадаргуун дээр наагдана.\n🌸Стикер бүрийн харьцаа 2.5см-4.5см хэмжээтэй",
+      "description": "",
+      "options": [],
+      "isFeatured": true,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 0,
+      "createdAt": "2026-11-21T09:48:31.743Z",
+      "updatedAt": "2026-11-26T09:26:01.963Z"
+    },
+    {
+      "id": 997116,
+      "slug": "urnaar-bichij-surya-tankhimyn-surgalt-997116",
+      "name": "🔷Урнаар Бичиж Суръя | Танхимын сургалт",
+      "sku": "EG3-997116",
+      "categoryId": 62375,
+      "categoryIds": [
+        62375,
+        16464
+      ],
+      "rootCategoryId": 16464,
+      "rootCategoryIds": [
+        16464
+      ],
+      "categoryName": "📚Сургалтууд🧑🏻‍🏫",
+      "vibeKey": "lettering",
+      "price": 120000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/5ef3bc2d-8b43-40de-aab6-6f664f5b5b0c.jpg",
+        "https://cdn.zochil.shop/b59563c1-983c-48dc-9a7a-b441e644eeb8.jpg",
+        "https://cdn.zochil.shop/3104cd00-6585-4ed8-8c4a-98aba3e1579d.jpg",
+        "https://cdn.zochil.shop/4d5574ca-6fb4-41f0-8b07-a03247fc9426.jpg",
+        "https://cdn.zochil.shop/4249cf4e-5a8a-40ac-b51e-25dba3d94e7f.jpg"
+      ],
+      "shortDescription": "🔥9 дэх жилдээ хичээллэж буй МОНГОЛЫН анхны Леттерингийн анхан шатны суурь техник олгох танхимын сургалт. Сургалтын бүх материал ҮНЭГҮЙ дагалддаг🔥",
+      "description": "🔷БИЙРЭН ЛЕТТЕРИНГИЙН ТАНХИМЫН СУРГАЛТ🔷\n🔷Чиглүүлэгч багштай танилцах нь: IG/cengdukei\n10 жилийн леттерингийн туршлагатай леттеринг артист, EGUL3-н үүсгэн байгуулагч Цэндүүхэй хичээлийг хөтлөн явуулах болно.\n\n🔷ТАНХИМЫН СУРГАЛТАНД ДАРААХ ЗҮЙЛС БАГТСАН БОЛНО.\nҮҮНД,\n- 2 удаа, нийт 8 академик цагийн сургалт\n- Леттерингийн сурах бичиг, дэвтэр, бийрэн үзэг зэрэг сургалтын материалаар ҮНЭГҮЙ хангана.\n- Сургалт нь 5 хэсгээс бүрдэх бөгөөд анхлан суралцагчид зориулсан ойлгомжтой материалуудаас бүрдэнэ.\n- Сургалтын явцад хичээлтэй холбоотой асуултаа багшаасаа чөлөөтэй асууж лавлах боломжтой.\n- Кофе цай уунгаа ая тухтай орчинд хичээллэнэ\n\n🔷БҮРТГҮҮЛЭХ ЗААВАРЧИЛГАА🔷\n1. Суралцах өдрөө сонгож дараарай.\n2. \"ШУУД АВАХ\" товч дээр дарна.\n3. Нэр, утасны дугаараа зөв бичээрэй. \nЖич: Төлбөр төлөх үед \"Хүргэлтийн төлбөр\" нь хасагдах тул бүү санаа зовоорой\n4. \"Төлбөр Төлөх\" товч дээр дарж зааврын дагуу төлбөрөө төлснөөр бүртгэл баталгаажна. Утсанд нь мэдээлэл 30 минутаас 1 цагийн дараа очих болно.\n\n🔷СУРГАЛТ БОЛОХ ГАЗАР🔷\n📍САРБОЛОР урлан: Натур худалдааны төвийн ард, Боролдойн гэр цэцэрлэгийн ертөнцийн зүгээр урд, 69-р байр, 1 давхарт\nGoogle Maps дээрээс \"Sarbolor\" гээд хайгаарай.\n🗺️Google Maps дээрээс харах: https://maps.app.goo.gl/tKKsvCmcdPjQFe6J6?g_st=ic\n🔷АНХААРАХ НЬ🔷\n-Суралцагч та бүртгүүлсэн өдөр цагтаа хоцролгүй ирээрэй.\n-Сургалтаас бүх материалаар хангах тул та ямар нэгэн зүйл бэлдэж ирэх шаардлагагүй.\n-Сурах өдөр ба цагийг нөхөх боломжгүй тул хичээлдээ цаг ба зориулалт гаргаарай.",
+      "options": [],
+      "isFeatured": true,
+      "isCourse": true,
+      "isCustomOrder": false,
+      "isOnSale": false,
+      "verifiedOrderCount": 6,
+      "createdAt": "2026-11-11T10:32:44.376Z",
+      "updatedAt": "2026-12-02T12:20:58.173Z"
+    },
+    {
+      "id": 546766,
+      "slug": "urnaar-bichij-surakh-uu-letteringiin-tsogts-surakh-bichig-546766",
+      "name": "\"Урнаар бичиж сурах уу\" - Леттерингийн цогц сурах бичиг",
+      "sku": "EG3-546766",
+      "categoryId": 62375,
+      "categoryIds": [
+        62375,
+        16464
+      ],
+      "rootCategoryId": 16464,
+      "rootCategoryIds": [
+        16464
+      ],
+      "categoryName": "📚Сургалтууд🧑🏻‍🏫",
+      "vibeKey": "lettering",
+      "price": 35000,
+      "salePrice": 31500,
+      "discountPercent": 10,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/96544028-d97f-4288-8ee2-641160014e0a.jpg",
+        "https://cdn.zochil.shop/4ad915e9-703f-4d2c-bfd9-34c69dfe4e99.jpg",
+        "https://cdn.zochil.shop/b21e6d3a-cce8-4559-8f43-f155710ae811.jpg"
+      ],
+      "shortDescription": "Леттеринг артист Б.Цэндүүхэйгийн зохиосон \"Урнаар бичиж сурах уу\" сурах бичиг нь анхлан суралцагчдад зориулсан маш чухал, хэрэгтэй мэдээллүүдээр дүүрэн бөгөөд дасгал ажлын хуудсууд, бонус хичээлүүдийг багтааснаараа маш онцлог.",
+      "description": "АГУУЛГА\nЛеттеринг гэж юу вэ?\nҮндсэн техникүүд\nБийрэн үзгүүдийн тухай\nКирил цагаан толгойн том ба жижиг үсэг, бичих аргачлал\nҮсгийн холболтын тухай ойлголт\nЗохиомж хийх аргачлал\nХуурмаг леттеринг ба бонус хичээл гэх мэт олон чухал агуулгаас бүрдэнэ.\nЦахим сургалт сонирхох бол ЭНД дараарай.",
+      "options": [],
+      "isFeatured": true,
+      "isCourse": true,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 48,
+      "createdAt": "2024-10-29T13:40:57.758Z",
+      "updatedAt": "2026-04-25T08:45:13.500Z"
+    },
+    {
+      "id": 166797,
+      "slug": "hand-lettering-surgalt-tsakhim-surgalt-166797",
+      "name": "🟣Hand Lettering сургалт🟣 | ЦАХИМ СУРГАЛТ",
+      "sku": "EG3-166797",
+      "categoryId": 16464,
+      "categoryIds": [
+        16464,
+        62375
+      ],
+      "rootCategoryId": 16464,
+      "rootCategoryIds": [
+        16464
+      ],
+      "categoryName": "✒️LETTERING✍🏻",
+      "vibeKey": "lettering",
+      "price": 90000,
+      "salePrice": 50000,
+      "discountPercent": 44,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/2bcbbd2d-6b3a-4de9-a99c-d0b74fc986f0.jpg",
+        "https://cdn.zochil.shop/c855293e-b0d6-4910-880e-51be3177bf73.jpg",
+        "https://cdn.zochil.shop/cfc5ee74-4e14-4103-b0cd-a6660f010c0f.jpg",
+        "https://cdn.zochil.shop/da7b0fa1-2960-4eec-bde0-73f750a7faf7.jpg",
+        "https://cdn.zochil.shop/a9a6ea1f-8963-4bbd-aac2-746b9b276bce.jpg",
+        "https://cdn.zochil.shop/2096ee26-9384-4272-8e60-af159aa822c7.jpg"
+      ],
+      "shortDescription": "🟠Аналог леттерингийн анхан шатны суурь техникүүдийн цахим сургалт🟠 // Сургалтанд бүртгүүлэхдээ \"Захиалах\" товч дээр даран бүх мэдээллээ бүрэн бичиж \"Төлбөр Төлөх\" товч дээр дарж зааврын дагуу төлбөрөө төлснөөр бүртгэл баталгаажна.",
+      "description": "🟣АНАЛОГ ЛЕТТЕРИНГИЙН ЦАХИМ СУРГАЛТ🟣\nХүссэн газраасаа ЛЕТТЕРИНГ сурцгаая!\nСУРГАЛТЫН МАТЕРИАЛАА ХҮЛЭЭЖ АВААД ШУУД ХИЧЭЭЛЭЭ ҮЗЭЖ БОЛНО\n\n🟣Чиглүүлэгч багштай танилцах нь: IG/cengdukei\n\n🟣ОНЛАЙН СУРГАЛТАНД ДАРААХ ЗҮЙЛС БАГТСАН БОЛНО. ҮҮНД,\n- 11 багц видео хичээл (Google Classroom дээр 3 сарын хугацаанд үзэх эрхтэй)\n- 4 удаагийн Google Meet зөвлөгөө, дээр нь өмнөх бүх зөвлөгөөг үзэх боломжтой (Google Meet дээр 7 хоног бүрийн Пүрэв гарагт)\n- Гарын авлага, нэртэй дэвтэр, стикер багц, бийрэн үзэг зэрэг сургалтын материалаар хангана.\n- Сургалтанд бүртгүүлснээс хойш 2-3 өдрийн* дотор сургалтын материал бүртгүүлсэн хаяг дээр хүргэгдэн очно.\n- Материалаа хүлээж аваад шууд хичээлээ үзэх боломжтой.\n*Орон нутаг руу ажлын 7 хоногийн дотор очно.\n\n🟣СУРАЛЦАГЧААС ШААРДАГДАХ ЗҮЙЛС🟣\n1. Өндөр хурдны интернэт холболт\n2. Gmail хаяг\n3. Дурын ухаалаг төхөөрөмж (Гар утас, компьютер, таблет г.м)\n4. Google Classroom апп-г өөрийн ухаалаг төхөөрөмж дээр татаж авах. (Компьютер бол интернэт хөтөчөөрөө орно)\n\n🟣БҮРТГҮҮЛЭХ ЗААВАРЧИЛГАА🟣\n1. \"Захиалах\" товч дээр дарна.\n2. Бүх мэдээллээ бүрэн бичнэ.\n4. \"НЭМЭЛТ МЭДЭЭЛЭЛ\" цонхонд Google Classroom-д бүртгэл үүсгэх Gmal хаягаа бичээрэй.\n5. \"Төлбөр Төлөх\" товч дээр дарж зааврын дагуу төлбөрөө төлснөөр бүртгэл баталгаажна.\n\n🟣АНХААРУУЛГА🟣\n⚠️ТӨЛБӨРӨӨ ТӨЛЖ, СУРГАЛТЫН МАТЕРИАЛАА ХҮЛЭЭН АВСНААС ХОЙШ СУРГАЛТЫН ХУГАЦААГ ЭХЭЛСЭН ГЭЖ ҮЗНЭ. СУРГАЛТ НЬ 30 ХОНОГИЙН ҮЗЭХ ЭРХТЭЙ БАЙНА. СУРГАЛТЫН ХУГАЦААГ СУНГАХ БОЛОМЖГҮЙ ТУЛ ТА СУРАЛЦАХ ХУГАЦААГАА САЙН ТООЦООЛОН БҮРТГҮҮЛНЭ ҮҮ⚠️",
+      "options": [],
+      "isFeatured": true,
+      "isCourse": true,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 245,
+      "createdAt": "2021-12-06T04:43:32.158Z",
+      "updatedAt": "2026-12-08T13:16:09.205Z"
+    },
+    {
+      "id": 143872,
+      "slug": "ipad-lettering-surgalt-tsakhim-surgalt-143872",
+      "name": "🟡iPad Lettering сургалт🟡 | ЦАХИМ СУРГАЛТ",
+      "sku": "EG3-143872",
+      "categoryId": 62375,
+      "categoryIds": [
+        62375,
+        16464
+      ],
+      "rootCategoryId": 16464,
+      "rootCategoryIds": [
+        16464
+      ],
+      "categoryName": "📚Сургалтууд🧑🏻‍🏫",
+      "vibeKey": "lettering",
+      "price": 90000,
+      "salePrice": 50000,
+      "discountPercent": 44,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/cb2589a5-8920-4919-9967-f3b741b2c453.jpg",
+        "https://cdn.zochil.shop/1d7e22aa-1543-4112-942a-cd2f0bcb895b.jpg",
+        "https://cdn.zochil.shop/2d0b8f38-a363-4a34-8b68-9e0afbd873d2.jpg",
+        "https://cdn.zochil.shop/53766704-5ad9-4bba-8eeb-fadc0bf2e5e8.jpg",
+        "https://cdn.zochil.shop/3bbb0ac3-b958-4e52-9855-f2fbc267b2d3.jpg",
+        "https://cdn.zochil.shop/c51e3fc5-232e-4501-bf36-b1b5a4a964df.jpg"
+      ],
+      "shortDescription": "🟠Дижитал леттерингийн анхан шатны суурь техникүүдийн цахим сургалт🟠 // Сургалтанд  бүртгүүлэхдээ \"ШУУД АВАХ\" товч дээр даран бүх мэдээллээ бүрэн бичиж \"Төлбөр Төлөх\" товч дээр дарж зааврын дагуу төлбөрөө төлснөөр бүртгэл баталгаажна.",
+      "description": "🟡LEARN TO iPAD LETTERING WITH CENGDUKEI🟡\nДижитал леттерингийн анхан шатны суурь техникүүдийг ЦАХИМААР сурах боломжтой боллоо💛Практик зааварчилгаан дээр суурьласан, олон олон FREEBIES-тай цахим сургалтандаа бүртгүүлээрэй!\n\n🟡Чиглүүлэгч багштай танилцах нь: IG/cengdukei\n\n🟡ДИЖИТАЛ ЛЕТТЕРИНГИЙН СУРГАЛТААС ДАРААХ ЦАХИМ МАТЕРИАЛУУД ҮНЭГҮЙ ОЧНО.\nҮҮНД,\n- Дасгал ажлын цогц хуудсууд\n- Бийрэн үзэгний сет (Cengdukei's Brush set for Procreate app)-\n 8 багц видео хичээл (Google Classroom дээр 3 сарын хугацаанд үзэх эрхтэй)\n- Чатаар зөвлөгөө авах боломж\n\n🟡 СУРАЛЦАГЧААС ШААРДАГДАХ ЗҮЙЛС🟡\n1. iPad + Apple Pencil 1st or 2nd, Pro (Apple Pencil дэмждэг бүх төрлийн iPad байж болно. Apple Pencil C-type-р бичих боломжгүй шүү)\n2. Procreate апп (App Store-с худалдан авна, 12,99$ үнэтэй апп)\n3. Өндөр хурдны интернэт холболт\n4. Gmail хаяг\n5. Дурын ухаалаг төхөөрөмж (Гар утас, компьютер, таблет г.м)\n7. Google Classroom апп-г өөрийн ухаалаг төхөөрөмж дээр татаж авах. (Компьютер бол интернэт хөтөчөөрөө орно)\n\n🟡БҮРТГҮҮЛЭХ ЗААВАРЧИЛГАА🟡\n1. \"Шууд авах\" товч дээр дарна.\n2. Нэр, утасны дугаараа зөв бичээрэй.\nЖич: Төлбөр төлөх үед \"Хүргэлтийн төлбөр\" нь хасагдах тул бүү санаа зовоорой\n3. Бодит биет материал очихгүй зөвхөн цахим материал очих тул Gmail хаягаа заавал бичээрэй.\n4. Google Classroom-д бүртгэл үүсгэх Gmail хаягаа \"НЭМЭЛТ МЭДЭЭЛЭЛ\" цонхонд бичээрэй. Мейл рүү нь цахим материал болон сургалттай холбоотой бусад мэдээлэл илгээгдэх юм.\n5. \"Төлбөр Төлөх\" товч дээр дарж зааврын дагуу төлбөрөө төлснөөр бүртгэл баталгаажна.\n\n🟡АНХААРУУЛГА🟡\n⚠️СУРАЛЦАГЧ НЬ ӨӨРӨӨ IPAD БОЛОН APPLE PENCIL, PROREATE АПП-АА ХУДАЛДАН АВСАН БАЙНА.\n⚠️ТӨЛБӨРӨӨ ТӨЛЖ, СУРГАЛТЫН МАТЕРИАЛАА ХҮЛЭЭН АВСНААС ХОЙШ СУРГАЛТЫН ХУГАЦААГ ЭХЭЛСЭН ГЭЖ ҮЗНЭ. СУРГАЛТ НЬ 100 ХОНОГИЙН ҮЗЭХ ЭРХТЭЙ БАЙНА. СУРГАЛТЫН ХУГАЦААГ ЦУЦЛАХ БОЛОН СУНГАХ БОЛОМЖГҮЙ ТУЛ ТА СУРАЛЦАХ ХУГАЦААГАА САЙН ТООЦООЛОН БҮРТГҮҮЛНЭ ҮҮ⚠️\n⚠️ТӨЛБӨРӨӨ ТӨЛЖ, СУУДАЛ БАТАЛГААЖУУЛСАН БОЛ СУРГАЛТЫН БҮХИЙ Л НӨХЦӨЛИЙГ ХҮЛЭЭН ЗӨВШӨӨРСӨН ГЭЖ ҮЗНЭ.⚠️",
+      "options": [],
+      "isFeatured": true,
+      "isCourse": true,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 183,
+      "createdAt": "2021-10-07T15:01:43.136Z",
+      "updatedAt": "2026-10-23T09:10:46.549Z"
+    },
+    {
+      "id": 65356,
+      "slug": "ontsgoi-nertei-devter-a5-devter-65356",
+      "name": "\"Онцгой Нэртэй Дэвтэр\" | А5 дэвтэр",
+      "sku": "EG3-65356",
+      "categoryId": 77328,
+      "categoryIds": [
+        77328,
+        113839,
+        113837,
+        16463,
+        113837,
+        16463,
+        113837
+      ],
+      "rootCategoryId": 16463,
+      "rootCategoryIds": [
+        16463,
+        113837
+      ],
+      "categoryName": "Нэртэй захиалгын дэвтэр",
+      "vibeKey": "notebooks",
+      "price": 12500,
+      "salePrice": 10500,
+      "discountPercent": 16,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/209aff97-441c-465b-98c0-61ef50337f94.jpg",
+        "https://cdn.zochil.shop/a1b7ef2f-8a95-432d-813e-10aeffa5038c.jpg",
+        "https://cdn.zochil.shop/95e1a4b1-b213-43b5-b78a-0f3aacf8ad42.jpg"
+      ],
+      "shortDescription": "🔶ДУРЛАСАН ЗҮЙЛЭЭ БҮТЭЭ🔶\n📙Захиалгын дэвтэр нь,\n- Таны хүссэн нэртэй.\n- 72 нүүртэй\n- Бүх хуудас нь цэгтэй, сайн чанарын шар цаастай.\n- 3 стикер дагалдана.\n- 30 өнгөлөг хавтаснаас сонголтоо хийх боломжтой.\n🍊Баталгаажсан захиалга 2 өдрийн дараа гарна✨",
+      "description": "📙ЗАХИАЛГА ӨГӨХ ЗААВАР📙\n\nОнцгой Нэртэй Дэвтэр захиалахдаа,\n1. Та хавтасны дугаараа сонгоод \"Захиалах\" товч дээр дарна. Хэрэв олон нэр дээр олон дэвтэр захиалах бол хавтасны дугаараа сонгоод \"Сагслах\" товч дээр дарна.\nЖич: Хавтасны тоон дээр дарахад бүтээгдэхүүний зураг хавтасны зургаар автоматаар солигдоно\n2. \"Төлбөр төлөх\" товч дээр дарна.\n3. Нэр, хаяг, утасны дугаараа оруулаарай. Хүргэлтийн бүсээ сонгохдоо, та захиалгаа хүргэлтээр авах бол \"Энгийн хүргэлт\", 7500₮, захиалгаа дэлгүүрээс шууд авах бол \"Дэлгүүрээс авах\", 0₮ гэж сонгоорой. Тайлбарыг уншаарай.\n4. \"Нэмэлт мэдээлэл\" хэсэгт захиалгаар бичүүлэх \"НЭРЭЭ\" бичнэ. Хэрэв олон нэр дээр дэвтэр захиалсан бол \"Нэр+Хавтасны дугаар\" гэж бичээрэй. Жишээ нь, Оюумаа+3, Сэргэлэн+27 гэх мэт.\n4. Нэмэлт мэдээллээ сайтар шалгаад, \"Хүргэлтийн нөхцөл\", \"Төлбөрийн мэдээлэл\" уншаад \"Үргэлжлүүлэх\" товч дээр дарж \"Qpay\" гэдгийг сонгоод \"Төлбөр төлөх\" гэж дараад төлбөрөө төлснөөр захиалга баталгаажна.",
+      "options": [],
+      "isFeatured": true,
+      "isCourse": false,
+      "isCustomOrder": true,
+      "isOnSale": true,
+      "verifiedOrderCount": 251,
+      "createdAt": "2021-03-21T08:05:50.151Z",
+      "updatedAt": "2026-12-07T13:55:18.097Z"
+    },
+    {
+      "id": 1013201,
+      "slug": "cucka-stickers-khuudsan-stiker-1013201",
+      "name": "🩷Cucka Stickers | Хуудсан стикер",
+      "sku": "EG3-1013201",
+      "categoryId": 16462,
+      "categoryIds": [
+        16462,
+        16470
+      ],
+      "rootCategoryId": 16462,
+      "rootCategoryIds": [
+        16462
+      ],
+      "categoryName": "❤️СТИКЕР😍",
+      "vibeKey": "stickers",
+      "price": 3000,
+      "salePrice": 2000,
+      "discountPercent": 33,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/e3177106-93e6-42b5-9480-d72d6f82440c.jpg"
+      ],
+      "shortDescription": "🩷Бүрэлттэй, гэрэлд гялалздаг гадаргуутай стикер хуудас - 1 хуудас🌸",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 0,
+      "createdAt": "2026-12-09T15:19:50.613Z",
+      "updatedAt": "2026-12-09T15:30:11.400Z"
+    },
+    {
+      "id": 1011014,
+      "slug": "charm-bagts-1011014",
+      "name": "🎄Charm багц🎁",
+      "sku": "EG3-1011014",
+      "categoryId": 72161,
+      "categoryIds": [
+        72161,
+        211082,
+        16460
+      ],
+      "rootCategoryId": 16460,
+      "rootCategoryIds": [
+        16460,
+        211082
+      ],
+      "categoryName": "🎉Бэлэг ба бусад🎁",
+      "vibeKey": "gifts",
+      "price": 32000,
+      "salePrice": 27200,
+      "discountPercent": 15,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/b618699c-4fdc-46a6-9c9a-a6815b336604.jpg",
+        "https://cdn.zochil.shop/54bdf3b7-8ee6-4dc6-a901-54f003326ead.jpg",
+        "https://cdn.zochil.shop/0754695a-b659-4cb7-91cd-7f259868ce50.jpg"
+      ],
+      "shortDescription": "",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 0,
+      "createdAt": "2026-12-05T08:34:07.560Z",
+      "updatedAt": "2026-12-05T08:53:09.314Z"
+    },
+    {
+      "id": 1011013,
+      "slug": "monita-2-bagts-1011013",
+      "name": "🎄Монита #2 багц🎁",
+      "sku": "EG3-1011013",
+      "categoryId": 72161,
+      "categoryIds": [
+        72161,
+        211082,
+        16460
+      ],
+      "rootCategoryId": 16460,
+      "rootCategoryIds": [
+        16460,
+        211082
+      ],
+      "categoryName": "🎉Бэлэг ба бусад🎁",
+      "vibeKey": "seasonal",
+      "price": 21000,
+      "salePrice": 17850,
+      "discountPercent": 15,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/715fa0b6-ca72-4ac8-b380-1a28ff42e1d2.jpg",
+        "https://cdn.zochil.shop/e17cc230-0562-4834-81cb-a32c10e19ce4.jpg"
+      ],
+      "shortDescription": "",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 0,
+      "createdAt": "2026-12-05T08:29:57.858Z",
+      "updatedAt": "2026-12-05T08:49:31.764Z"
+    },
+    {
+      "id": 1011012,
+      "slug": "monita-1-bagts-1011012",
+      "name": "🎄Монита #1 багц🎁",
+      "sku": "EG3-1011012",
+      "categoryId": 72161,
+      "categoryIds": [
+        72161,
+        211082,
+        16460
+      ],
+      "rootCategoryId": 16460,
+      "rootCategoryIds": [
+        16460,
+        211082
+      ],
+      "categoryName": "🎉Бэлэг ба бусад🎁",
+      "vibeKey": "seasonal",
+      "price": 33000,
+      "salePrice": 28050,
+      "discountPercent": 15,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/737185df-6618-487b-9184-57921819af65.jpg",
+        "https://cdn.zochil.shop/57858e54-a461-47ec-a529-7db1436c444a.jpg",
+        "https://cdn.zochil.shop/085ede0d-8d58-4b58-8ff5-b13bbfacb632.jpg"
+      ],
+      "shortDescription": "",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 0,
+      "createdAt": "2026-12-05T08:28:57.211Z",
+      "updatedAt": "2026-12-05T08:46:12.823Z"
+    },
+    {
+      "id": 1011011,
+      "slug": "khoorkhon-2-bagts-1011011",
+      "name": "🎄Хөөрхөн #2 багц🎁",
+      "sku": "EG3-1011011",
+      "categoryId": 72161,
+      "categoryIds": [
+        72161,
+        211082,
+        16460
+      ],
+      "rootCategoryId": 16460,
+      "rootCategoryIds": [
+        16460,
+        211082
+      ],
+      "categoryName": "🎉Бэлэг ба бусад🎁",
+      "vibeKey": "gifts",
+      "price": 33000,
+      "salePrice": 28050,
+      "discountPercent": 15,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/f0e247ed-d71c-4379-93d1-cf1a33aee4d5.jpg",
+        "https://cdn.zochil.shop/708fa8b7-cd98-4637-ab82-8e4df01969bb.jpg",
+        "https://cdn.zochil.shop/03534058-7659-4a24-8cc9-f64b556c79f0.jpg"
+      ],
+      "shortDescription": "",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 0,
+      "createdAt": "2026-12-05T08:28:29.060Z",
+      "updatedAt": "2026-12-05T08:43:34.709Z"
+    },
+    {
+      "id": 1011009,
+      "slug": "khoorkhon-1-bagts-1011009",
+      "name": "🎄Хөөрхөн #1 багц🎁",
+      "sku": "EG3-1011009",
+      "categoryId": 72161,
+      "categoryIds": [
+        72161,
+        211082,
+        16460
+      ],
+      "rootCategoryId": 16460,
+      "rootCategoryIds": [
+        16460,
+        211082
+      ],
+      "categoryName": "🎉Бэлэг ба бусад🎁",
+      "vibeKey": "gifts",
+      "price": 38500,
+      "salePrice": 30600,
+      "discountPercent": 21,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/c467a430-002d-456d-af50-139590fa9093.jpg",
+        "https://cdn.zochil.shop/bfd090ac-457b-4848-ad5c-0328afbf58d0.jpg",
+        "https://cdn.zochil.shop/cfb833f2-85fe-412b-bf5c-d24d190ea258.jpg"
+      ],
+      "shortDescription": "",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 0,
+      "createdAt": "2026-12-05T08:27:30.914Z",
+      "updatedAt": "2026-12-05T08:40:42.155Z"
+    },
+    {
+      "id": 1009959,
+      "slug": "belgiin-khairtsag-1009959",
+      "name": "🎄Бэлгийн хайрцаг🎄",
+      "sku": "EG3-1009959",
+      "categoryId": 211082,
+      "categoryIds": [
+        211082,
+        16460,
+        72161
+      ],
+      "rootCategoryId": 211082,
+      "rootCategoryIds": [
+        211082,
+        16460
+      ],
+      "categoryName": "🎄ШИНЭ ЖИЛ🥳",
+      "vibeKey": "seasonal",
+      "price": 6000,
+      "salePrice": 5000,
+      "discountPercent": 17,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/89440a9c-c3b4-41c7-9ce1-e52cfd08a23f.jpg"
+      ],
+      "shortDescription": "Манайхаас худалдан авсан бүтээгдэхүүнүүдээ хийгээд бэлэглэх боломжтой \"Бэлгийн хоосон хайрцаг\"",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 0,
+      "createdAt": "2026-12-04T05:13:43.223Z",
+      "updatedAt": "2026-12-05T08:53:38.303Z"
+    },
+    {
+      "id": 1006183,
+      "slug": "shine-on-il-zakhidal-1006183",
+      "name": "🎄ШИНЭ ОН❄️ил захидал",
+      "sku": "EG3-1006183",
+      "categoryId": 211082,
+      "categoryIds": [
+        211082,
+        16460,
+        62500,
+        62502
+      ],
+      "rootCategoryId": 211082,
+      "rootCategoryIds": [
+        211082,
+        16460
+      ],
+      "categoryName": "🎄ШИНЭ ЖИЛ🥳",
+      "vibeKey": "seasonal",
+      "price": 2000,
+      "salePrice": 1500,
+      "discountPercent": 25,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/e2606b8f-9ab7-4ead-bb60-8476a2471591.jpg"
+      ],
+      "shortDescription": "✨EGUL3 Ил Захидал нь,\n- Гоё ганган леттеринг үгсээр чимсэн\n- Ардаа үг бичих хэсэгтэй\n- Марк наах боломжтой\n- Таныг, таны хайртай хүмүүсийг жаргалтай болгоно",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 0,
+      "createdAt": "2026-11-26T09:19:57.130Z",
+      "updatedAt": "2026-11-26T09:20:35.463Z"
+    },
+    {
+      "id": 1006180,
+      "slug": "ovoo-tsasan-okhin-il-zakhidal-1006180",
+      "name": "🩵ӨВӨӨ&Цасан охин❄️ил захидал",
+      "sku": "EG3-1006180",
+      "categoryId": 211082,
+      "categoryIds": [
+        211082,
+        16460,
+        62500,
+        62502
+      ],
+      "rootCategoryId": 211082,
+      "rootCategoryIds": [
+        211082,
+        16460
+      ],
+      "categoryName": "🎄ШИНЭ ЖИЛ🥳",
+      "vibeKey": "seasonal",
+      "price": 2000,
+      "salePrice": 1500,
+      "discountPercent": 25,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/97d5cedf-c5dd-4b69-873d-984e50c8c35a.jpg"
+      ],
+      "shortDescription": "✨EGUL3 Ил Захидал нь,\n- Гоё ганган леттеринг үгсээр чимсэн\n- Ардаа үг бичих хэсэгтэй\n- Марк наах боломжтой\n- Таныг, таны хайртай хүмүүсийг жаргалтай болгоно",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 1,
+      "createdAt": "2026-11-26T09:18:04.403Z",
+      "updatedAt": "2026-11-26T09:21:05.537Z"
+    },
+    {
+      "id": 1006170,
+      "slug": "shine-jil-a5-devter-1006170",
+      "name": "🎄ШИНЭ ЖИЛ🩵 | А5 дэвтэр",
+      "sku": "EG3-1006170",
+      "categoryId": 16463,
+      "categoryIds": [
+        16463,
+        81568,
+        211082
+      ],
+      "rootCategoryId": 16463,
+      "rootCategoryIds": [
+        16463,
+        211082
+      ],
+      "categoryName": "📒ДЭВТЭР📒",
+      "vibeKey": "notebooks",
+      "price": 9000,
+      "salePrice": 7200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/229b56dc-c6ba-4c30-a02b-ae9a88a4a6bf.jpg",
+        "https://cdn.zochil.shop/0be9f9f3-681e-4696-a459-8c2ca582c12c.jpg"
+      ],
+      "shortDescription": "🎄А5 дэвтэр нь,\n🌟 Дэвтэр нь 72 нүүртэй\n🌟 Дотор: Цулгай\n🌟 Тэмдэглэл хөтлөх, sketch хийхэд хамгийн тохирсон A5 хэмжээтэй\n🌟 Дэвтэр бүр 180 хэм бүтэн дэлгэгдэнэ\nЛеттеринг артист IG/cengdukei -тэй хамтран бид сэтгэлээн шингээн урлан үүтгэв❤\n🩵Be Creative✨",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 0,
+      "createdAt": "2026-11-26T08:55:38.026Z",
+      "updatedAt": "2026-12-05T08:13:56.968Z"
+    },
+    {
+      "id": 1006167,
+      "slug": "shine-jil-a5-devter-1006167",
+      "name": "🎄ШИНЭ ЖИЛ💚 | А5 дэвтэр",
+      "sku": "EG3-1006167",
+      "categoryId": 16463,
+      "categoryIds": [
+        16463,
+        81568,
+        211082
+      ],
+      "rootCategoryId": 16463,
+      "rootCategoryIds": [
+        16463,
+        211082
+      ],
+      "categoryName": "📒ДЭВТЭР📒",
+      "vibeKey": "notebooks",
+      "price": 9000,
+      "salePrice": 7200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/9f28b168-85a8-4a0e-bbe5-7c7d7dd60e75.jpg",
+        "https://cdn.zochil.shop/43485ede-c91e-47e6-9db6-6cc8f188991f.jpg"
+      ],
+      "shortDescription": "🎄А5 дэвтэр нь,\n🌟 Дэвтэр нь 72 нүүртэй\n🌟 Дотор: Цулгай\n🌟 Тэмдэглэл хөтлөх, sketch хийхэд хамгийн тохирсон A5 хэмжээтэй\n🌟 Дэвтэр бүр 180 хэм бүтэн дэлгэгдэнэ\nЛеттеринг артист IG/cengdukei -тэй хамтран бид сэтгэлээн шингээн урлан үүтгэв❤\n🩵Be Creative✨",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 0,
+      "createdAt": "2026-11-26T08:54:52.964Z",
+      "updatedAt": "2026-12-05T08:13:30.820Z"
+    },
+    {
+      "id": 1004933,
+      "slug": "bayart-moch-a5-devter-1004933",
+      "name": "🎄БАЯРТ МӨЧ🩷 | А5 дэвтэр",
+      "sku": "EG3-1004933",
+      "categoryId": 16463,
+      "categoryIds": [
+        16463,
+        81568,
+        211082
+      ],
+      "rootCategoryId": 16463,
+      "rootCategoryIds": [
+        16463,
+        211082
+      ],
+      "categoryName": "📒ДЭВТЭР📒",
+      "vibeKey": "notebooks",
+      "price": 9000,
+      "salePrice": 7200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/e2c0cdbc-8959-421a-af7e-648b4b7ec5c9.jpg",
+        "https://cdn.zochil.shop/bac2dea9-3ee4-41e1-ac07-a0ceb07619f3.jpg"
+      ],
+      "shortDescription": "🎄А5 дэвтэр нь,\n🌟 Дэвтэр нь 72 нүүртэй\n🌟 Дотор: Цулгай\n🌟 Тэмдэглэл хөтлөх, sketch хийхэд хамгийн тохирсон A5 хэмжээтэй\n🌟 Дэвтэр бүр 180 хэм бүтэн дэлгэгдэнэ\nЛеттеринг артист IG/cengdukei -тэй хамтран бид сэтгэлээн шингээн урлан үүтгэв❤\n🩵Be Creative✨",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 0,
+      "createdAt": "2026-11-24T01:02:43.534Z",
+      "updatedAt": "2026-12-05T08:13:20.579Z"
+    },
+    {
+      "id": 1004212,
+      "slug": "bugatai-kalendar-1004212",
+      "name": "🦌Бугатай календарь🎄🗓️",
+      "sku": "EG3-1004212",
+      "categoryId": 211082,
+      "categoryIds": [
+        211082,
+        16460
+      ],
+      "rootCategoryId": 211082,
+      "rootCategoryIds": [
+        211082,
+        16460
+      ],
+      "categoryName": "🎄ШИНЭ ЖИЛ🥳",
+      "vibeKey": "seasonal",
+      "price": 20000,
+      "salePrice": 17000,
+      "discountPercent": 15,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/216b8f04-be67-4ca0-8cc9-98ae86a8d91b.jpg"
+      ],
+      "shortDescription": "🦌Модон, үзэмжтэй, сувинерэн, сар өдрөө сольж болдог хөөрхөн календарь🎄🗓️",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 0,
+      "createdAt": "2026-11-22T11:04:20.815Z",
+      "updatedAt": "2026-11-22T11:06:47.595Z"
+    },
+    {
+      "id": 1001252,
+      "slug": "shine-ony-mend-il-zakhidal-1001252",
+      "name": "♥️Шинэ оны мэнд🎄ил захидал",
+      "sku": "EG3-1001252",
+      "categoryId": 211082,
+      "categoryIds": [
+        211082,
+        16460,
+        62500,
+        62502
+      ],
+      "rootCategoryId": 211082,
+      "rootCategoryIds": [
+        211082,
+        16460
+      ],
+      "categoryName": "🎄ШИНЭ ЖИЛ🥳",
+      "vibeKey": "seasonal",
+      "price": 2000,
+      "salePrice": 1500,
+      "discountPercent": 25,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/7a13d421-8ec1-49bc-a2ea-05ce6cc84e97.png"
+      ],
+      "shortDescription": "✨EGUL3 Ил Захидлууд нь,\n- Гоё ганган леттеринг үгсээр чимсэн\n- Ардаа үг бичих хэсэгтэй\n- Марк наах боломжтой\n- Таныг, таны хайртай хүмүүсийг жаргалтай болгоно",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 1,
+      "createdAt": "2026-11-19T11:05:28.049Z",
+      "updatedAt": "2026-11-26T09:11:48.369Z"
+    },
+    {
+      "id": 1001250,
+      "slug": "shine-ony-mend-il-zakhidal-1001250",
+      "name": "💚Шинэ оны мэнд🎄ил захидал",
+      "sku": "EG3-1001250",
+      "categoryId": 211082,
+      "categoryIds": [
+        211082,
+        62503,
+        62502,
+        16460
+      ],
+      "rootCategoryId": 211082,
+      "rootCategoryIds": [
+        211082,
+        16460
+      ],
+      "categoryName": "🎄ШИНЭ ЖИЛ🥳",
+      "vibeKey": "seasonal",
+      "price": 2000,
+      "salePrice": 1500,
+      "discountPercent": 25,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/79dc1425-9ccb-4f8d-a524-842531f32bb9.png"
+      ],
+      "shortDescription": "✨EGUL3 Ил Захидлууд нь,\n- Гоё ганган леттеринг үгсээр чимсэн\n- Ардаа үг бичих хэсэгтэй\n- Марк наах боломжтой\n- Таныг, таны хайртай хүмүүсийг жаргалтай болгоно",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 0,
+      "createdAt": "2026-11-19T11:05:16.247Z",
+      "updatedAt": "2026-12-08T06:21:44.705Z"
+    },
+    {
+      "id": 998082,
+      "slug": "id-shidtei-shine-jil-khuudsan-stiker-998082",
+      "name": "🎄Ид Шидтэй Шинэ жил🎄 хуудсан стикер",
+      "sku": "EG3-998082",
+      "categoryId": 211082,
+      "categoryIds": [
+        211082,
+        16462,
+        16470
+      ],
+      "rootCategoryId": 211082,
+      "rootCategoryIds": [
+        211082,
+        16462
+      ],
+      "categoryName": "🎄ШИНЭ ЖИЛ🥳",
+      "vibeKey": "stickers",
+      "price": 8000,
+      "salePrice": 6400,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/370fa111-0bde-4547-861c-21541e063b9d.jpg"
+      ],
+      "shortDescription": "🎄Үг, зургаас стикерээс бүрдэх Леттеринг стикер хуудас✨\n🎄Гадаргууны бүрэлттэй\n🎄Шууд хуулаад наах зориулттай\n🎄Бүх гадаргуун дээр наагдана.\n🌸Стикер бүрийн харьцаа 2.5см-4.5см хэмжээтэй",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 1,
+      "createdAt": "2026-11-14T05:15:54.747Z",
+      "updatedAt": "2026-12-05T08:56:42.568Z"
+    },
+    {
+      "id": 988980,
+      "slug": "arsan-tulkhuuriin-oosruud-988980",
+      "name": "🔑Арьсан Түлхүүрийн Оосрууд✨",
+      "sku": "EG3-988980",
+      "categoryId": 89209,
+      "categoryIds": [
+        89209,
+        16460,
+        89209
+      ],
+      "rootCategoryId": 16460,
+      "rootCategoryIds": [
+        16460
+      ],
+      "categoryName": "🎀CUTE ACCESSORIES👛",
+      "vibeKey": "gifts",
+      "price": 17000,
+      "salePrice": 13600,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/8dc67080-0509-4ab3-ab9b-7c53228b7aca.jpg"
+      ],
+      "shortDescription": "IG/amhandmadeam -н арьсан түлхүүрийн оосрууд✨🔑\nТаалагдснаа сонгоорой🌸",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 0,
+      "createdAt": "2026-10-28T10:08:48.150Z",
+      "updatedAt": "2026-10-28T10:26:29.675Z"
+    },
+    {
+      "id": 988964,
+      "slug": "teddy-daavuun-oosor-988964",
+      "name": "🌷 TEDDY🧸 даавуун оосор",
+      "sku": "EG3-988964",
+      "categoryId": 16460,
+      "categoryIds": [
+        16460,
+        89209
+      ],
+      "rootCategoryId": 16460,
+      "rootCategoryIds": [
+        16460
+      ],
+      "categoryName": "🎈СУВИНЕР💌",
+      "vibeKey": "gifts",
+      "price": 6500,
+      "salePrice": 5200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/bda6ab4c-8321-48f4-92a1-fb2af17cea4b.jpg"
+      ],
+      "shortDescription": "🧸Хөөрхөн TEDDY🌷даавуун оосор\n👜Түлхүүр, цүнхнээсээ зүүгээрэй\n🌸Хөөрхөн эгдүүтэй\n🎁Бэлгэнд өгмөөр...",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 1,
+      "createdAt": "2026-10-28T09:34:00.626Z",
+      "updatedAt": "2026-11-30T07:52:45.683Z"
+    },
+    {
+      "id": 988950,
+      "slug": "totoro-modon-oosor-988950",
+      "name": "💛ТОТОРО🌳 модон оосор",
+      "sku": "EG3-988950",
+      "categoryId": 16460,
+      "categoryIds": [
+        16460,
+        89209
+      ],
+      "rootCategoryId": 16460,
+      "rootCategoryIds": [
+        16460
+      ],
+      "categoryName": "🎈СУВИНЕР💌",
+      "vibeKey": "gifts",
+      "price": 17000,
+      "salePrice": 13600,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/7bee25b3-d013-4f67-bb1c-d886751e23d5.jpg"
+      ],
+      "shortDescription": "Бидний хөрш хөөрхөн ТОТОРО💛🌳оосор\n🪵Байгалийн модон\n👜Түлхүүр, цүнхнээсээ зүүгээрэй\n🌸Хөөрхөн эгдүүтэй\n🎁Бэлгэнд өгмөөр...",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 0,
+      "createdAt": "2026-10-28T09:20:17.607Z",
+      "updatedAt": "2026-11-06T13:38:20.923Z"
+    },
+    {
+      "id": 988948,
+      "slug": "morkhon-modon-oosor-988948",
+      "name": "💜МОРЬХОН🐴 модон оосор",
+      "sku": "EG3-988948",
+      "categoryId": 16460,
+      "categoryIds": [
+        16460,
+        89209
+      ],
+      "rootCategoryId": 16460,
+      "rootCategoryIds": [
+        16460
+      ],
+      "categoryName": "🎈СУВИНЕР💌",
+      "vibeKey": "gifts",
+      "price": 15000,
+      "salePrice": 12000,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/c55a0f19-33e4-4349-bc22-a399f65f86f8.jpg"
+      ],
+      "shortDescription": "Бие нь жижигхэн ч, бэлчээр шиг том хань чинь болно🐴💜\n🪵Байгалийн модон\n👜Түлхүүр, цүнхнээсээ зүүгээрэй\n🌸Хөөрхөн эгдүүтэй\n🎁Бэлгэнд өгмөөр...",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 0,
+      "createdAt": "2026-10-28T09:19:27.279Z",
+      "updatedAt": "2026-11-06T13:38:38.330Z"
+    },
+    {
+      "id": 953900,
+      "slug": "stiker-khuudas-12-cm-9-cm-953900",
+      "name": "Стикер хуудас 12 cm * 9 cm",
+      "sku": "EG3-953900",
+      "categoryId": 113837,
+      "categoryIds": [
+        113837,
+        113838
+      ],
+      "rootCategoryId": 113837,
+      "rootCategoryIds": [
+        113837
+      ],
+      "categoryName": "🛒ЗАХИАЛГА🛍️",
+      "vibeKey": "stickers",
+      "price": 2100,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/dbe19da2-9af5-4cdc-9b92-a5d6dfde637f.png"
+      ],
+      "shortDescription": "12см*9см хэмжээнд ихдээ 6-8ш стикер багтах стикер хуудас. Стикер хуудас нь бүрэлттэй, хагас зүсэлттэй (kiss-cut). Захиалагчийн өгсөн эх бэлтгэлээр хэвлэлийг гүйцэтгэнэ. 1 хуудас 2100₮, багадаа 40 хуудасны захиалга авна.",
+      "description": "Захиалгын стикерүүд нь,\n🟡 Өнгөлөг\n🟡 Гадуураа бүрэлттэй \n🟡 Зургийн хэлбэрийн дагуу зүсэлттэй \n⏳Бэлэн болох хугацаа: 1-3 хоног\n🧑🏻‍💻Захиалагч эх тус бүрээ .png (background-гүй), .psd өргөтгөлтэйгээр бэлдэж өгнө. Та эхээ бэлдэж мейл рүү илгээгээд чат бичээрэй🔥🤟 ✉️И-мейл: info@egul3.com",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": true,
+      "isOnSale": false,
+      "verifiedOrderCount": 0,
+      "createdAt": "2026-09-11T05:26:18.473Z",
+      "updatedAt": "2026-10-24T07:40:30.566Z"
+    },
+    {
+      "id": 920441,
+      "slug": "ub-girl-a5-devter-920441",
+      "name": "UB GIRL | А5 дэвтэр",
+      "sku": "EG3-920441",
+      "categoryId": 16463,
+      "categoryIds": [
+        16463,
+        81568
+      ],
+      "rootCategoryId": 16463,
+      "rootCategoryIds": [
+        16463
+      ],
+      "categoryName": "📒ДЭВТЭР📒",
+      "vibeKey": "notebooks",
+      "price": 9000,
+      "salePrice": 7200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/cef737a4-0548-4e5b-983b-c4a630c26bb2.jpg"
+      ],
+      "shortDescription": "🩵А5 дэвтэр нь,\n🌟 Дэвтэр нь 72 нүүртэй\n🌟 Цэгтэй, цулгай хосолсон\n🌟 Шаргал цаастай\n🌟 Бужо хөтлөхөд хамгийн тохирсон A5 хэмжээтэй\n🌟 Дэвтэр бүр 180 хэм бүтэн дэлгэгдэнэ\nЛеттеринг артист IG/cengdukei -тэй хамтран бид сэтгэлээн шингээн урлан үүтгэв❤\n🩵Be Creative✨",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 0,
+      "createdAt": "2026-07-28T11:23:16.168Z",
+      "updatedAt": "2026-12-01T11:31:56.977Z"
+    },
+    {
+      "id": 920439,
+      "slug": "tuushtai-a5-devter-920439",
+      "name": "ТУУШТАЙ | А5 дэвтэр",
+      "sku": "EG3-920439",
+      "categoryId": 16463,
+      "categoryIds": [
+        16463,
+        81568
+      ],
+      "rootCategoryId": 16463,
+      "rootCategoryIds": [
+        16463
+      ],
+      "categoryName": "📒ДЭВТЭР📒",
+      "vibeKey": "notebooks",
+      "price": 9000,
+      "salePrice": 7200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/40407ede-1673-40e6-a677-72f5961b692e.jpg"
+      ],
+      "shortDescription": "🩵А5 дэвтэр нь,\n🌟 Дэвтэр нь 72 нүүртэй\n🌟 Цэгтэй, цулгай хосолсон\n🌟 Тэмдэглэл болон sketch зурахад хамгийн тохирсон A5 хэмжээтэй\n🌟 Дэвтэр бүр 180 хэм бүтэн дэлгэгдэнэ\nЛеттеринг артист IG/cengdukei -тэй хамтран бид сэтгэлээн шингээн урлан үүтгэв❤\n🩵Be Creative✨",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 1,
+      "createdAt": "2026-07-28T11:21:09.136Z",
+      "updatedAt": "2026-12-01T11:32:34.493Z"
+    },
+    {
+      "id": 911530,
+      "slug": "blindbox-space-molly-green-911530",
+      "name": "BlindBox | Space Molly GREEN",
+      "sku": "EG3-911530",
+      "categoryId": 16460,
+      "categoryIds": [
+        16460,
+        335436
+      ],
+      "rootCategoryId": 16460,
+      "rootCategoryIds": [
+        16460
+      ],
+      "categoryName": "🎈СУВИНЕР💌",
+      "vibeKey": "gifts",
+      "price": 14000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/244c8549-08a4-4571-bb5b-2d1af24eb4e3.jpg"
+      ],
+      "shortDescription": "🟢Хайрцаг бүрд дүр давхцахгүй\n🟢Random-р сонгон илгээгдэнэ\n🟢Цуглуулгандаа нэмээрэй.",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": false,
+      "verifiedOrderCount": 0,
+      "createdAt": "2026-07-16T09:08:18.399Z",
+      "updatedAt": "2026-12-01T11:36:05.369Z"
+    },
+    {
+      "id": 911529,
+      "slug": "blindbox-space-molly-emoji-911529",
+      "name": "BlindBox | Space Molly EMOJI",
+      "sku": "EG3-911529",
+      "categoryId": 16460,
+      "categoryIds": [
+        16460,
+        89209,
+        335436
+      ],
+      "rootCategoryId": 16460,
+      "rootCategoryIds": [
+        16460
+      ],
+      "categoryName": "🎈СУВИНЕР💌",
+      "vibeKey": "gifts",
+      "price": 14000,
+      "salePrice": 11200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/56d4f8e5-e782-44bc-9b25-945a44c52f8b.jpg"
+      ],
+      "shortDescription": "🟠Хайрцаг бүрд дүр давхцахгүй\n🟠Random-р сонгон илгээгдэнэ\n🟠Цуглуулгандаа нэмээрэй.",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 0,
+      "createdAt": "2026-07-16T09:04:24.160Z",
+      "updatedAt": "2026-12-01T11:36:59.255Z"
+    },
+    {
+      "id": 909862,
+      "slug": "ulaanbaatar-stiker-khuudas-shine-909862",
+      "name": "💚ULAANBAATAR🇲🇳 стикер хуудас | ШИНЭ",
+      "sku": "EG3-909862",
+      "categoryId": 16470,
+      "categoryIds": [
+        16470,
+        16462
+      ],
+      "rootCategoryId": 16462,
+      "rootCategoryIds": [
+        16462
+      ],
+      "categoryName": "Стикер хуудсууд",
+      "vibeKey": "stickers",
+      "price": 8000,
+      "salePrice": 6400,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/b418251b-d9d8-429a-8ad4-b6c97e4233b9.png"
+      ],
+      "shortDescription": "EGUL3-н \"💚ULAANBAATAR🇲🇳\" стикер хуудас нь,\n🇲🇳Гадаргууны бүрэлттэй\n🇲🇳Шууд хуулаад наах зориулттай\n🇲🇳Бүх гадаргуун дээр наагдана.\n🇲🇳Стикер бүрийн харьцаа 2.5см-4.5см хэмжээтэй",
+      "description": "⚠️АНХААРУУЛГА: \"Стикер хуудас\" цуврал бүтээгдэхүүнтэй холбоотой бүх бичвэр, тайпографикүүд, зургууд нь Монгол улсын \"Зохиогчийн эрх болон түүнд хамаарах эрхийн тухай хууль\"-иар хамгаалагдсан бөгөөд зохиогчийн бүх эрх нь \"EGUL3 Creative Studio\" ХХК-д хадгалагдана. Эрх эзэмшигчийн зөвшөөрөлгүйгээр ашиглахыг хуулиар хориглоно!",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 0,
+      "createdAt": "2026-07-06T10:13:01.387Z",
+      "updatedAt": "2026-11-26T09:26:19.627Z"
+    },
+    {
+      "id": 909829,
+      "slug": "la-amore-stiker-khuudas-909829",
+      "name": "✨LA AMORE♥️ стикер хуудас",
+      "sku": "EG3-909829",
+      "categoryId": 16470,
+      "categoryIds": [
+        16470,
+        16462
+      ],
+      "rootCategoryId": 16462,
+      "rootCategoryIds": [
+        16462
+      ],
+      "categoryName": "Стикер хуудсууд",
+      "vibeKey": "stickers",
+      "price": 8000,
+      "salePrice": 6400,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/7d8d4efa-45c3-43b1-975a-7189588a7f03.jpg"
+      ],
+      "shortDescription": "EGUL3-н \"LA AMORE\" стикер хуудас нь,\n🌆Гадаргууны бүрэлттэй\n🌆Шууд хуулаад наах зориулттай\n🌆Бүх гадаргуун дээр наагдана.\n🌆Стикер бүрийн харьцаа 2.5см-4.5см хэмжээтэй",
+      "description": "⚠️АНХААРУУЛГА: \"Стикер хуудас\" цуврал бүтээгдэхүүнтэй холбоотой бүх бичвэр, тайпографикүүд, зургууд нь Монгол улсын \"Зохиогчийн эрх болон түүнд хамаарах эрхийн тухай хууль\"-иар хамгаалагдсан бөгөөд зохиогчийн бүх эрх нь \"EGUL3 Creative Studio\" ХХК-д хадгалагдана. Эрх эзэмшигчийн зөвшөөрөлгүйгээр ашиглахыг хуулиар хориглоно!",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 1,
+      "createdAt": "2026-07-06T08:16:41.135Z",
+      "updatedAt": "2026-11-26T09:26:33.287Z"
+    },
+    {
+      "id": 888038,
+      "slug": "saikhan-ugs-stikeriin-bagts-888038",
+      "name": "\"Сайхан Үгс\" стикерийн багц",
+      "sku": "EG3-888038",
+      "categoryId": 16468,
+      "categoryIds": [
+        16468,
+        16462,
+        16468
+      ],
+      "rootCategoryId": 16462,
+      "rootCategoryIds": [
+        16462
+      ],
+      "categoryName": "Стикер багцууд",
+      "vibeKey": "stickers",
+      "price": 9000,
+      "salePrice": 7200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/0e02e253-b439-4ee4-964e-3fbb6a3c974d.jpg"
+      ],
+      "shortDescription": "🥰Сайхан Үгс🥰 11 ширхэгтэй жижиг стикертэй багц\n🌟Бүрэн зүсэлттэй\n🌟Гадаргууны бүрэлттэй\n🌟Ямар ч гадаргуу дээр наахад тохиромжтой\n🌟Нөүтбүүкээ чимж гоёмоор хөөрхөн стикерүүд\n🌟 Стикер бүрийн хэмжээ нь 3 см-3.2 см хэмжээтэй",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 3,
+      "createdAt": "2026-05-20T03:55:07.178Z",
+      "updatedAt": "2026-08-23T17:17:28.865Z"
+    },
+    {
+      "id": 870536,
+      "slug": "logotoi-a4-khevlel-870536",
+      "name": "Логотой А4 хэвлэл",
+      "sku": "EG3-870536",
+      "categoryId": 113838,
+      "categoryIds": [
+        113838,
+        113837
+      ],
+      "rootCategoryId": 113837,
+      "rootCategoryIds": [
+        113837
+      ],
+      "categoryName": "🛍️Захиалгын стикер🔖",
+      "vibeKey": "custom",
+      "price": 15000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/fe9fcd02-e6aa-4781-9bf3-47a51958345e.jpg"
+      ],
+      "shortDescription": "5.5см хүртэл хэмжээтэй, хэлбэрийн дагуу хагас зүсэлттэй, А4 дээр өрсөн хэмжээтэй гарна.",
+      "description": "Захиалгын стикерүүд нь,\n🟡 Өнгөлөг\n🟡 Гадуураа бүрэлттэй \n🟡 Зургийн хэлбэрийн дагуу зүсэлттэй \n⏳Бэлэн болох хугацаа: 1-3 хоног\n🧑🏻‍💻Захиалагч эх тус бүрээ .png (background-гүй), .psd өргөтгөлтэйгээр бэлдэж өгнө. Та эхээ бэлдэж мейл рүү илгээгээд чат бичээрэй🔥🤟\n✉️И-мейл: info@egul3.com",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": true,
+      "isOnSale": false,
+      "verifiedOrderCount": 0,
+      "createdAt": "2026-04-23T09:44:15.219Z",
+      "updatedAt": "2026-04-23T10:21:24.225Z"
+    },
+    {
+      "id": 869523,
+      "slug": "kind-vibes-stiker-khuudas-869523",
+      "name": "✨KIND VIBES♥️ стикер хуудас",
+      "sku": "EG3-869523",
+      "categoryId": 16470,
+      "categoryIds": [
+        16470,
+        16462
+      ],
+      "rootCategoryId": 16462,
+      "rootCategoryIds": [
+        16462
+      ],
+      "categoryName": "Стикер хуудсууд",
+      "vibeKey": "stickers",
+      "price": 8000,
+      "salePrice": 6400,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/544744aa-2102-4024-81bf-36c3e760440b.jpg"
+      ],
+      "shortDescription": "EGUL3-н \"KIND VIBES\" стикер хуудас нь,\n🌆Гадаргууны бүрэлттэй\n🌆Шууд хуулаад наах зориулттай\n🌆Бүх гадаргуун дээр наагдана.\n🌆Стикер бүрийн харьцаа 2.5см-4.5см хэмжээтэй",
+      "description": "⚠️АНХААРУУЛГА: \"Стикер хуудас\" цуврал бүтээгдэхүүнтэй холбоотой бүх бичвэр, тайпографикүүд, зургууд нь Монгол улсын \"Зохиогчийн эрх болон түүнд хамаарах эрхийн тухай хууль\"-иар хамгаалагдсан бөгөөд зохиогчийн бүх эрх нь \"EGUL3 Creative Studio\" ХХК-д хадгалагдана. Эрх эзэмшигчийн зөвшөөрөлгүйгээр ашиглахыг хуулиар хориглоно!",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 1,
+      "createdAt": "2026-04-22T07:22:27.584Z",
+      "updatedAt": "2026-11-26T09:26:43.995Z"
+    },
+    {
+      "id": 815977,
+      "slug": "tsevkhen-a5-devter-815977",
+      "name": "Цэвхэн | А5 дэвтэр",
+      "sku": "EG3-815977",
+      "categoryId": 16463,
+      "categoryIds": [
+        16463,
+        81568
+      ],
+      "rootCategoryId": 16463,
+      "rootCategoryIds": [
+        16463
+      ],
+      "categoryName": "📒ДЭВТЭР📒",
+      "vibeKey": "notebooks",
+      "price": 9000,
+      "salePrice": 7200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/242745ec-57c0-436f-aa8e-3495fe360bc2.jpg"
+      ],
+      "shortDescription": "🩵А5 дэвтэр нь,\n🌟 Дэвтэр нь 72 нүүртэй\n🌟 Цэгтэй, цулгай хосолсон\n🌟 Тэмдэглэл болон sketch зурахад хамгийн тохирсон A5 хэмжээтэй\n🌟 Дэвтэр бүр 180 хэм бүтэн дэлгэгдэнэ\nЛеттеринг артист IG/cengdukei -тэй хамтран бид сэтгэлээн шингээн урлан үүтгэв❤\n🩵Be Creative✨",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 1,
+      "createdAt": "2026-03-11T12:04:43.008Z",
+      "updatedAt": "2026-12-01T11:32:51.804Z"
+    },
+    {
+      "id": 810734,
+      "slug": "belgiin-kart-gift-card-810734",
+      "name": "🎁Бэлгийн карт | Gift card♥️",
+      "sku": "EG3-810734",
+      "categoryId": 287959,
+      "categoryIds": [
+        287959,
+        72161,
+        16460
+      ],
+      "rootCategoryId": 16460,
+      "rootCategoryIds": [
+        16460
+      ],
+      "categoryName": "Бэлгийн карт",
+      "vibeKey": "gifts",
+      "price": 50000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/01fa520c-c593-42f7-a8d9-34231b0422e9.jpg"
+      ],
+      "shortDescription": "Бид танд гурван төрлийн үнийн дүнтэй бэлгийн картыг санал болгож байгаадаа их баяртай байна. Та хайртай хүмүүс, найз нөхөд, тэдний бяцхан үрст ямар бэлэг өгөхөө мэдэхгүй эргэлзэж байвал манай картууд хамгийн тохиромжтой сонголтуудын нэг байж чадна гэдэгт итгэж байна. ",
+      "description": "Бид танд гурван төрлийн үнийн дүнтэй бэлгийн картыг санал болгож байгаадаа их баяртай байна. Та хайртай хүмүүс, найз нөхөд, тэдний бяцхан үрст ямар бэлэг өгөхөө мэдэхгүй эргэлзэж байвал манай картууд хамгийн тохиромжтой сонголтуудын нэг байж чадна гэдэгт итгэж байна. \n\nБэлгийн карт үйлчлэх зарчим:\nБэлгийн карт хүлээн авсан хүн манай онлайн дэлгүүрт худалдан авалт хийх үед үнийн дүнгээс картын дүнг хасуулж ашиглана.\nЖишээ: Батаа найздаа 100 мянган төгрөгийн карт бэлэглэв. Бэлэг хүлээж авсан хүн манай онлайн дэлгүүрээс 180 мянган төгрөгийн бүтээгдэхүүн сонголоо гэхэд төлбөр хийх үедээ Батаагийн өгсөн 100 мянган төгрөгийг хасуулан, үлдсэн 80 мянган төгрөгийг төлнө гэсэн үг юм.\nТа худалдан авалт хийхээсээ өмнө доорх зүйлсийг анхаарна уу:\n- Бэлгийн картыг манай онлайн дэлгүүрт байгаа бүх бүтээгдэхүүн дээр ашиглаж болно. Зарим бүтээгдэхүүн зөвхөн урьдчилсан захиалгаар ирдгийг анхаарна уу. \n- Бэлгийн карт худалдан авахдаа заавал өөрийн холбоо барих дугаараа оруулна уу. Нэмэлт мэдээлэл дээр бэлэг авах хүний дугаарыг оруулаарай.\n\n- Хэрэв та найздаа e-mail-р гэнэтийн бэлэг барихыг хүсэж байвал өөрийн болон бэлэг хүлээн авах хүний мейл хаягийг заавал оруулна уу. \n\n- Төлбөр хүлээн авсны дараа бид тухайн хүнтэй холбогдон тусгай кодтой, мэндчилгээтэй цахим картыг илгээх болно. Нэмэлт мэдээлэл хэсэгт та тухайн хүндээ хэлэх сайхан үгсээ бичиж үлдээгээрэй.\n\n- Код 180 хоногийн турш хүчинтэй байна.\nКод ашиглах явцад асуудал гарвал, манай инстаграм хаягаар маань холбогдоорой.",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": false,
+      "verifiedOrderCount": 1,
+      "createdAt": "2026-03-01T02:46:04.353Z",
+      "updatedAt": "2026-03-01T03:03:13.052Z"
+    },
+    {
+      "id": 752970,
+      "slug": "modon-galt-tereg-752970",
+      "name": "🚂Модон галт тэрэг🎄",
+      "sku": "EG3-752970",
+      "categoryId": 211082,
+      "categoryIds": [
+        211082,
+        16460
+      ],
+      "rootCategoryId": 211082,
+      "rootCategoryIds": [
+        211082,
+        16460
+      ],
+      "categoryName": "🎄ШИНЭ ЖИЛ🥳",
+      "vibeKey": "seasonal",
+      "price": 20000,
+      "salePrice": 17000,
+      "discountPercent": 15,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/2d1e5ea2-f7d8-4cec-9954-b5d39fbd0107.jpg"
+      ],
+      "shortDescription": "🚂Модон, үзэмжтэй, сувинерэн галт тэргүүд🎄",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 0,
+      "createdAt": "2025-11-26T15:54:01.013Z",
+      "updatedAt": "2026-11-22T11:07:18.856Z"
+    },
+    {
+      "id": 752778,
+      "slug": "ensekh-a5-devter-752778",
+      "name": "Энсэх | А5 дэвтэр",
+      "sku": "EG3-752778",
+      "categoryId": 16463,
+      "categoryIds": [
+        16463,
+        81568
+      ],
+      "rootCategoryId": 16463,
+      "rootCategoryIds": [
+        16463
+      ],
+      "categoryName": "📒ДЭВТЭР📒",
+      "vibeKey": "notebooks",
+      "price": 9000,
+      "salePrice": 7200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/427bd62a-1d68-4e95-a588-92e279768eac.jpg"
+      ],
+      "shortDescription": "🩵Энсэх (A5) дэвтэр нь,\n🌟 Дэвтэр нь 80 нүүртэй\n🌟 Цэгтэй &amp; цулгай хосолсон\n🌟 Шаргал цаастай\n🌟 Бужо хөтлөхөд хамгийн тохирсон A5 хэмжээтэй\n🌟 Дэвтэр бүр 180 хэм бүтэн дэлгэгдэнэ\nЛеттеринг артист IG/cengdukei -тэй хамтран бид сэтгэлээн шингээн урлан үүтгэв❤\n🩵Be Creative✨",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 4,
+      "createdAt": "2025-11-26T09:12:32.561Z",
+      "updatedAt": "2026-12-01T11:33:14.062Z"
+    },
+    {
+      "id": 743985,
+      "slug": "sain-uu-khoorkhonoo-il-zakhidal-743985",
+      "name": "😍Сайн уу хөөрхөнөө😍 ил захидал",
+      "sku": "EG3-743985",
+      "categoryId": 16460,
+      "categoryIds": [
+        16460,
+        62500,
+        62502
+      ],
+      "rootCategoryId": 16460,
+      "rootCategoryIds": [
+        16460
+      ],
+      "categoryName": "🎈СУВИНЕР💌",
+      "vibeKey": "gifts",
+      "price": 2000,
+      "salePrice": 1500,
+      "discountPercent": 25,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/58ca1be3-37ac-4a97-87c8-7ed7dd735bc7.jpg"
+      ],
+      "shortDescription": "✨EGUL3 Ил Захидлууд нь,\n- Гоё ганган леттеринг үгсээр чимсэн\n- Ардаа үг бичих хэсэгтэй\n- Марк наах боломжтой\n- Таныг, таны хайртай хүмүүсийг жаргалтай болгоно",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 1,
+      "createdAt": "2025-11-12T17:44:45.065Z",
+      "updatedAt": "2026-11-26T09:12:23.076Z"
+    },
+    {
+      "id": 743984,
+      "slug": "urgelj-bayartai-bai-il-zakhidal-743984",
+      "name": "🤩Үргэлж баяртай бай😇 ил захидал",
+      "sku": "EG3-743984",
+      "categoryId": 16460,
+      "categoryIds": [
+        16460,
+        62500,
+        62502
+      ],
+      "rootCategoryId": 16460,
+      "rootCategoryIds": [
+        16460
+      ],
+      "categoryName": "🎈СУВИНЕР💌",
+      "vibeKey": "gifts",
+      "price": 2000,
+      "salePrice": 1500,
+      "discountPercent": 25,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/29e4e1b3-a6eb-4a81-aa40-94b5e8936e71.jpg"
+      ],
+      "shortDescription": "✨EGUL3 Ил Захидлууд нь,\n- Гоё ганган леттеринг үгсээр чимсэн\n- Ардаа үг бичих хэсэгтэй\n- Марк наах боломжтой\n- Таныг, таны хайртай хүмүүсийг жаргалтай болгоно",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 4,
+      "createdAt": "2025-11-12T17:43:37.235Z",
+      "updatedAt": "2026-11-26T09:12:31.673Z"
+    },
+    {
+      "id": 743983,
+      "slug": "bayar-khurgee-il-zakhidal-743983",
+      "name": "🥳Баяр хүргэе🎉 ил захидал",
+      "sku": "EG3-743983",
+      "categoryId": 16460,
+      "categoryIds": [
+        16460,
+        62500,
+        62502
+      ],
+      "rootCategoryId": 16460,
+      "rootCategoryIds": [
+        16460
+      ],
+      "categoryName": "🎈СУВИНЕР💌",
+      "vibeKey": "gifts",
+      "price": 2000,
+      "salePrice": 1500,
+      "discountPercent": 25,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/19cbb1b9-b043-45a3-9e85-fa358fc5e09b.jpg"
+      ],
+      "shortDescription": "✨EGUL3 Ил Захидлууд нь,\n- Гоё ганган леттеринг үгсээр чимсэн\n- Ардаа үг бичих хэсэгтэй\n- Марк наах боломжтой\n- Таныг, таны хайртай хүмүүсийг жаргалтай болгоно",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 2,
+      "createdAt": "2025-11-12T17:42:50.854Z",
+      "updatedAt": "2026-11-26T09:12:42.688Z"
+    },
+    {
+      "id": 743974,
+      "slug": "mundag-shuu-il-zakhidal-743974",
+      "name": "🥰Мундаг шүү👍🏻 ил захидал",
+      "sku": "EG3-743974",
+      "categoryId": 16460,
+      "categoryIds": [
+        16460,
+        62500,
+        62502
+      ],
+      "rootCategoryId": 16460,
+      "rootCategoryIds": [
+        16460
+      ],
+      "categoryName": "🎈СУВИНЕР💌",
+      "vibeKey": "gifts",
+      "price": 2000,
+      "salePrice": 1500,
+      "discountPercent": 25,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/fc1a7a0d-7a56-4f95-875f-b8fc72a9d46e.jpg"
+      ],
+      "shortDescription": "✨EGUL3 Ил Захидлууд нь,\n- Гоё ганган леттеринг үгсээр чимсэн\n- Ардаа үг бичих хэсэгтэй\n- Марк наах боломжтой\n- Таныг, таны хайртай хүмүүсийг жаргалтай болгоно",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 2,
+      "createdAt": "2025-11-12T17:41:54.251Z",
+      "updatedAt": "2026-11-26T09:12:53.040Z"
+    },
+    {
+      "id": 743973,
+      "slug": "torson-odriin-mend-il-zakhidal-743973",
+      "name": "🥳Төрсөн өдрийн мэнд🎁 ил захидал",
+      "sku": "EG3-743973",
+      "categoryId": 16460,
+      "categoryIds": [
+        16460,
+        62500,
+        62502
+      ],
+      "rootCategoryId": 16460,
+      "rootCategoryIds": [
+        16460
+      ],
+      "categoryName": "🎈СУВИНЕР💌",
+      "vibeKey": "gifts",
+      "price": 2000,
+      "salePrice": 1500,
+      "discountPercent": 25,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/8e8e27d6-f702-4c68-9316-c4525369d110.jpg"
+      ],
+      "shortDescription": "✨EGUL3 Ил Захидлууд нь,\n- Гоё ганган леттеринг үгсээр чимсэн\n- Ардаа үг бичих хэсэгтэй\n- Марк наах боломжтой\n- Таныг, таны хайртай хүмүүсийг жаргалтай болгоно",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 1,
+      "createdAt": "2025-11-12T17:41:45.020Z",
+      "updatedAt": "2026-11-26T09:13:01.921Z"
+    },
+    {
+      "id": 726303,
+      "slug": "okhoordom-stikeriin-bagts-726303",
+      "name": "\"Өхөөрдөм\" стикерийн багц",
+      "sku": "ESU001",
+      "categoryId": 16462,
+      "categoryIds": [
+        16462,
+        16468
+      ],
+      "rootCategoryId": 16462,
+      "rootCategoryIds": [
+        16462
+      ],
+      "categoryName": "❤️СТИКЕР😍",
+      "vibeKey": "stickers",
+      "price": 6500,
+      "salePrice": 5200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/065325ff-4c70-4192-8828-a515d9f3806b.jpg"
+      ],
+      "shortDescription": "🥰ӨХӨӨРДӨМ🥰 23 ширхэгтэй жижиг стикертэй багц",
+      "description": "Өхөөрдөж эгдүүрмээр жижиг стикерний цуглуулга. Нийт 23 дүрсээс бүрдсэн.🌟Бүрэн зүсэлттэй🌟Гадаргууны бүрэлттэй🌟Ямар ч гадаргуу дээр наахад тохиромжтой🌟Нөүтбүүкээ чимж гоёмоор хөөрхөн стикерүүд🌟 Стикер бүрийн хэмжээ нь 3 см-3.5 см хэмжээтэй🌸Зураг дээрх стикерүүд нэг багц болно🌸",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 4,
+      "createdAt": "2025-10-15T07:31:18.426Z",
+      "updatedAt": "2025-10-15T07:31:31.410Z"
+    },
+    {
+      "id": 726296,
+      "slug": "veirido-stikeriin-bagts-726296",
+      "name": "🐾ВЭЙРИДО😽 стикерийн багц",
+      "sku": "EG3-726296",
+      "categoryId": 16462,
+      "categoryIds": [
+        16462,
+        16468
+      ],
+      "rootCategoryId": 16462,
+      "rootCategoryIds": [
+        16462
+      ],
+      "categoryName": "❤️СТИКЕР😍",
+      "vibeKey": "stickers",
+      "price": 6500,
+      "salePrice": 5200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/4b43bfd3-4a83-4283-89f3-922b5b4fb924.jpg"
+      ],
+      "shortDescription": "🐾ВЭЙРИДО😽 22 ширхэгтэй жижиг стикертэй багц\n🌟Бүрэн зүсэлттэй\n🌟Гадаргууны бүрэлттэй\n🌟Ямар ч гадаргуу дээр наахад тохиромжтой\n🌟Нөүтбүүкээ чимж гоёмоор хөөрхөн стикерүүд\n🌟 Стикер бүрийн хэмжээ нь 3 см-3.2 см хэмжээтэй",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 2,
+      "createdAt": "2025-10-15T07:25:53.780Z",
+      "updatedAt": "2025-10-15T07:26:13.713Z"
+    },
+    {
+      "id": 726295,
+      "slug": "nul-khoorkhon-stikeriin-bagts-726295",
+      "name": "\"Нуль Хөөрхөн\" стикерийн багц",
+      "sku": "EG3-726295",
+      "categoryId": 16468,
+      "categoryIds": [
+        16468,
+        16462,
+        16468
+      ],
+      "rootCategoryId": 16462,
+      "rootCategoryIds": [
+        16462
+      ],
+      "categoryName": "Стикер багцууд",
+      "vibeKey": "stickers",
+      "price": 6500,
+      "salePrice": 5200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/789aa58a-8ef9-4dea-b231-860574083997.jpg"
+      ],
+      "shortDescription": "🥰НУЛЬ ХӨӨРХӨН🥰 24 ширхэгтэй жижиг стикертэй багц\n🌟Бүрэн зүсэлттэй\n🌟Гадаргууны бүрэлттэй\n🌟Ямар ч гадаргуу дээр наахад тохиромжтой\n🌟Нөүтбүүкээ чимж гоёмоор хөөрхөн стикерүүд\n🌟 Стикер бүрийн хэмжээ нь 3 см-3.2 см хэмжээтэй",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 4,
+      "createdAt": "2025-10-15T07:24:56.336Z",
+      "updatedAt": "2025-10-15T07:25:15.089Z"
+    },
+    {
+      "id": 726291,
+      "slug": "boon-egduutei-stikeriin-bagts-726291",
+      "name": "\"Бөөн Эгдүүтэй\" стикерийн багц",
+      "sku": "EG3-726291",
+      "categoryId": 16462,
+      "categoryIds": [
+        16462,
+        16468
+      ],
+      "rootCategoryId": 16462,
+      "rootCategoryIds": [
+        16462
+      ],
+      "categoryName": "❤️СТИКЕР😍",
+      "vibeKey": "stickers",
+      "price": 6500,
+      "salePrice": 5200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/f8e55eee-5eea-497d-a4ea-7cea1b07d32e.jpg"
+      ],
+      "shortDescription": "💓Бөөн Эгдүүтэй💓 25 ширхэгтэй жижиг стикертэй багц",
+      "description": "Таныг эгдүүрүүлэх жижиг стикерний цуглуулга. Нийт 25 дүрсээс бүрдсэн.🌟Бүрэн зүсэлттэй🌟Гадаргууны бүрэлттэй🌟Ямар ч гадаргуу дээр наахад тохиромжтой🌟Нөүтбүүкээ чимж гоёмоор хөөрхөн стикерүүд🌟 Стикер бүрийн хэмжээ нь 3 см-3.2 см хэмжээтэй🌸Зураг дээрх стикерүүд нэг багц болно🌸",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 2,
+      "createdAt": "2025-10-15T07:08:58.919Z",
+      "updatedAt": "2025-10-15T07:09:09.121Z"
+    },
+    {
+      "id": 722901,
+      "slug": "love-yourself-stiker-khuudas-722901",
+      "name": "💕Love Yourself💖 стикер хуудас",
+      "sku": "EG3-722901",
+      "categoryId": 16470,
+      "categoryIds": [
+        16470,
+        16462
+      ],
+      "rootCategoryId": 16462,
+      "rootCategoryIds": [
+        16462
+      ],
+      "categoryName": "Стикер хуудсууд",
+      "vibeKey": "stickers",
+      "price": 8000,
+      "salePrice": 6400,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/dad42d1e-f85f-4721-8832-0da8f51f8381.jpg"
+      ],
+      "shortDescription": "EGUL3-н \"Love Yourself\" стикер хуудас нь,\n🌆Гадаргууны бүрэлттэй\n🌆Шууд хуулаад наах зориулттай\n🌆Бүх гадаргуун дээр наагдана.\n🌆Стикер бүрийн харьцаа 2.5см-4.5см хэмжээтэй",
+      "description": "⚠️АНХААРУУЛГА: \"Стикер хуудас\" цуврал бүтээгдэхүүнтэй холбоотой бүх бичвэр, тайпографикүүд, зургууд нь Монгол улсын \"Зохиогчийн эрх болон түүнд хамаарах эрхийн тухай хууль\"-иар хамгаалагдсан бөгөөд зохиогчийн бүх эрх нь \"EGUL3 Creative Studio\" ХХК-д хадгалагдана. Эрх эзэмшигчийн зөвшөөрөлгүйгээр ашиглахыг хуулиар хориглоно!",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 5,
+      "createdAt": "2025-10-07T08:38:07.641Z",
+      "updatedAt": "2026-11-26T09:26:58.948Z"
+    },
+    {
+      "id": 710607,
+      "slug": "soft-brush-pen-710607",
+      "name": "🆕Soft Brush Pen🆕",
+      "sku": "EG3-710607",
+      "categoryId": 16474,
+      "categoryIds": [
+        16474,
+        62401,
+        16464
+      ],
+      "rootCategoryId": 16464,
+      "rootCategoryIds": [
+        16464,
+        62401
+      ],
+      "categoryName": "✒️Бийрэн үзэг🖌",
+      "vibeKey": "lettering",
+      "price": 6000,
+      "salePrice": 5700,
+      "discountPercent": 5,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/1b76e38c-e9f4-426e-a660-b46cfc549b8e.jpg"
+      ],
+      "shortDescription": "✏Бужочдын хамгийн хэрэгтэй зэвсэг🖋 - Soft Brush Pen (Pentel, Kanji brush-тай хошуу нь ижил)",
+      "description": "Нарийн хошуутай (жижиг)\nУсан суурьтай\nХошуу нь Pentel, Kanji бийрэн үзэгтэй ижилхэн",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 97,
+      "createdAt": "2025-09-09T02:44:51.704Z",
+      "updatedAt": "2026-12-08T01:08:05.145Z"
+    },
+    {
+      "id": 705183,
+      "slug": "zakhialgyn-a4-jaaz-705183",
+      "name": "Захиалгын А4 жааз",
+      "sku": "EG3-705183",
+      "categoryId": 72162,
+      "categoryIds": [
+        72162,
+        16460
+      ],
+      "rootCategoryId": 16460,
+      "rootCategoryIds": [
+        16460
+      ],
+      "categoryName": "💟Леттерингтэй жаазнууд🖼️",
+      "vibeKey": "custom",
+      "price": 55000,
+      "salePrice": 46750,
+      "discountPercent": 15,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/29601bff-f977-4e1e-a60f-990eb3880c75.jpg"
+      ],
+      "shortDescription": "Хүссэн үгээ бичүүлэх боломжтой леттерингтэй жаазны үйлчилгээ\n🩵Жааз нь А4 хэмжээтэй байна\n✨Та 20-30 үг бичүүлэх боломжтой\n🩵Үгс нь леттерингийн тигээр, гараар бичигдэнэ\n🔥Захиалга нь баталгаажснаас хойш 2 хоногт бэлэн болно",
+      "description": "ЗАХИАЛГА ӨГӨХ ЗААВАР\n\"Захиалах\" товч дээр дарна\n\"Хүргэлтийн мэдээлэл\"-ээ бүрэн бичнэ\n\"Нэмэлт мэдээлэл\" хэсэгт та \"өөрийн бичүүлэхийг хүссэн\" үгсээ бичнэ. 20-30 үг бичүүлэх боломжтой.\n\"Төлбөр төлөх\" товчийг дарж Qpay эсхүл Дансаар шилжүүлэх сонголтоос аль нэгийг сонгон зааврын дагуу төлбөрөө төлснөөр таны захиалга баталгаажна.\n\nСАНАМЖ\nЗахиалга тань төлбөрөө төлж баталгаажуулснаас хойш 2 хоногт бэлэн болохыг анхаарна уу.",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": true,
+      "isOnSale": true,
+      "verifiedOrderCount": 0,
+      "createdAt": "2025-08-30T02:51:54.869Z",
+      "updatedAt": "2026-02-13T04:22:37.590Z"
+    },
+    {
+      "id": 702231,
+      "slug": "stikeren-boroo-kholimog-stiker-bagts-702231",
+      "name": "🌦СТИКЕРЭН БОРОО 🌈 холимог стикер багц",
+      "sku": "EG3-702231",
+      "categoryId": 16468,
+      "categoryIds": [
+        16468,
+        16461,
+        16462
+      ],
+      "rootCategoryId": 16462,
+      "rootCategoryIds": [
+        16462,
+        16461
+      ],
+      "categoryName": "Стикер багцууд",
+      "vibeKey": "stickers",
+      "price": 9000,
+      "salePrice": 7200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/93915a0a-159a-430e-9c0f-4b50a6ff4b10.png"
+      ],
+      "shortDescription": "💛Том жижиг олон стикерний цуглуулга (24 стикер)🫰",
+      "description": "Үгтэй стикерний цуглуулга. Нийт 24 үг болон жижиг зургаас бүрдсэн.\n🌟24 стикертэй\n🌟Бүрэн зүсэлттэй\n🌟Гадаргууны бүрэлттэй\n🌟Ямар ч гадаргуу дээр наахад тохиромжтой\n🌟Өдөр бүр харж мотивацлагдахаар хөөрхөн стикерүүд\n🌟 Стикер бүрийн хэмжээ нь 3.0-4.0см хэмжээтэй\n🌸Зураг дээрх нэг багц болно🌸",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 4,
+      "createdAt": "2025-08-23T07:32:19.478Z",
+      "updatedAt": "2025-10-16T09:08:03.842Z"
+    },
+    {
+      "id": 697769,
+      "slug": "random-cute-tigger-stiker-khuudas-697769",
+      "name": "Random Cute (Tigger) стикер хуудас",
+      "sku": "EG3-697769",
+      "categoryId": 16470,
+      "categoryIds": [
+        16470,
+        16462
+      ],
+      "rootCategoryId": 16462,
+      "rootCategoryIds": [
+        16462
+      ],
+      "categoryName": "Стикер хуудсууд",
+      "vibeKey": "stickers",
+      "price": 4000,
+      "salePrice": 3200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/56a4c202-fcf4-4093-b1b8-a6c1d28acbd6.jpg"
+      ],
+      "shortDescription": "\"Random Cute\" стикер хуудас (13.5см*8см) нь\n🌸Төрөл бүр нь 7 стикерээс бүрдсэн\n🌸Гадаргууны бүрэлттэй\n🌸Шууд хуулаад наах зориулттай\n🌸Бүх гадаргуун дээр наагдана.\n🌸Стикер бүрийн хэмжээс 2.5см-4.5см",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 1,
+      "createdAt": "2025-08-12T08:43:26.703Z",
+      "updatedAt": "2025-10-16T09:07:50.173Z"
+    },
+    {
+      "id": 697768,
+      "slug": "random-cute-bunny-stiker-khuudas-697768",
+      "name": "Random Cute (Bunny) стикер хуудас",
+      "sku": "EG3-697768",
+      "categoryId": 16470,
+      "categoryIds": [
+        16470,
+        16462
+      ],
+      "rootCategoryId": 16462,
+      "rootCategoryIds": [
+        16462
+      ],
+      "categoryName": "Стикер хуудсууд",
+      "vibeKey": "stickers",
+      "price": 4000,
+      "salePrice": 3200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/850b18df-a73c-4b1d-8cb6-8bc96cc0aaf9.jpg"
+      ],
+      "shortDescription": "\"Random Cute\" стикер хуудас (13.5см*8см) нь\n🌸Төрөл бүр нь 7 стикерээс бүрдсэн\n🌸Гадаргууны бүрэлттэй\n🌸Шууд хуулаад наах зориулттай\n🌸Бүх гадаргуун дээр наагдана.\n🌸Стикер бүрийн хэмжээс 2.5см-4.5см",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 1,
+      "createdAt": "2025-08-12T08:37:22.911Z",
+      "updatedAt": "2025-10-16T09:07:50.173Z"
+    },
+    {
+      "id": 697767,
+      "slug": "charming-lettering-stiker-khuudas-697767",
+      "name": "CHARMING LETTERING стикер хуудас",
+      "sku": "EG3-697767",
+      "categoryId": 16470,
+      "categoryIds": [
+        16470,
+        16462
+      ],
+      "rootCategoryId": 16462,
+      "rootCategoryIds": [
+        16462
+      ],
+      "categoryName": "Стикер хуудсууд",
+      "vibeKey": "lettering",
+      "price": 4000,
+      "salePrice": 3200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/649bb3f5-c097-498c-8344-eb9968d3abd7.jpg"
+      ],
+      "shortDescription": "\"CHARMING LETTERING\" стикер хуудас (13.5см*8см) нь\n🌸Төрөл бүр нь 7 стикерээс бүрдсэн\n🌸Гадаргууны бүрэлттэй\n🌸Шууд хуулаад наах зориулттай\n🌸Бүх гадаргуун дээр наагдана.\n🌸Стикер бүрийн хэмжээс 2.5см-4.5см",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 4,
+      "createdAt": "2025-08-12T08:36:32.310Z",
+      "updatedAt": "2025-10-16T09:07:50.173Z"
+    },
+    {
+      "id": 640902,
+      "slug": "ulam-khoorkhon-stiker-bagts-640902",
+      "name": "♥️Улам ХӨӨРХӨН🥰 стикер багц",
+      "sku": "EG3-640902",
+      "categoryId": 16462,
+      "categoryIds": [
+        16462,
+        16468
+      ],
+      "rootCategoryId": 16462,
+      "rootCategoryIds": [
+        16462
+      ],
+      "categoryName": "❤️СТИКЕР😍",
+      "vibeKey": "stickers",
+      "price": 9000,
+      "salePrice": 7200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/7342a1e1-b70f-499b-8c64-b507daa239a1.jpg"
+      ],
+      "shortDescription": "Үгтэй стикерний цуглуулга. Нийт 11 үгээс бүрдсэн.\n🌟11 үгтэй стикертэй\n🌟Бүрэн зүсэлттэй\n🌟Гадаргууны бүрэлттэй\n🌟Ямар ч гадаргуу дээр наахад тохиромжтой\n🌟Өдөр бүр харж мотивацлагдахаар хөөрхөн стикерүүд\n🌟 Стикер бүрийн хэмжээ нь 5.0-5.5см хэмжээтэй\n🌸Зураг дээрх үгүүд нэг багц болно🌸",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 5,
+      "createdAt": "2025-04-19T06:35:45.985Z",
+      "updatedAt": "2025-10-16T09:08:03.842Z"
+    },
+    {
+      "id": 585670,
+      "slug": "urgelj-bayartai-bai-a5-devter-585670",
+      "name": "Үргэлж Баяртай Бай | А5 дэвтэр",
+      "sku": "EG3-585670",
+      "categoryId": 16463,
+      "categoryIds": [
+        16463,
+        81568,
+        16463
+      ],
+      "rootCategoryId": 16463,
+      "rootCategoryIds": [
+        16463
+      ],
+      "categoryName": "📒ДЭВТЭР📒",
+      "vibeKey": "notebooks",
+      "price": 9000,
+      "salePrice": 7200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/0a1ab448-be50-47b2-8036-edbf2e04bdc7.jpg"
+      ],
+      "shortDescription": "🩵Үргэлж Баяртай Бай (A5) дэвтэр нь,\n🌟 Дэвтэр нь 80 нүүртэй\n🌟 Цэгтэй &amp; цулгай хосолсон\n🌟 Шаргал цаастай\n🌟 Бужо хөтлөхөд хамгийн тохирсон A5 хэмжээтэй\n🌟 Дэвтэр бүр 180 хэм бүтэн дэлгэгдэнэ\nЛеттеринг артист IG/cengdukei -тэй хамтран бид сэтгэлээн шингээн урлан үүтгэв❤\n🩵Be Creative✨",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 5,
+      "createdAt": "2025-01-09T14:58:24.334Z",
+      "updatedAt": "2026-12-01T11:34:55.719Z"
+    },
+    {
+      "id": 585669,
+      "slug": "delkhii-duuren-khair-a5-devter-585669",
+      "name": "Дэлхий Дүүрэн Хайр | А5 дэвтэр",
+      "sku": "EG3-585669",
+      "categoryId": 16463,
+      "categoryIds": [
+        16463,
+        81568,
+        16463
+      ],
+      "rootCategoryId": 16463,
+      "rootCategoryIds": [
+        16463
+      ],
+      "categoryName": "📒ДЭВТЭР📒",
+      "vibeKey": "notebooks",
+      "price": 9000,
+      "salePrice": 7200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/61a35757-7c27-4991-b298-b4338746e4ba.jpg"
+      ],
+      "shortDescription": "🩵Дэлхий Дүүрэн Хайр (A5) дэвтэр нь,\n🌟 Дэвтэр нь 80 нүүртэй\n🌟 Цэгтэй &amp; цулгай хосолсон\n🌟 Шаргал цаастай\n🌟 Бужо хөтлөхөд хамгийн тохирсон A5 хэмжээтэй\n🌟 Дэвтэр бүр 180 хэм бүтэн дэлгэгдэнэ\nЛеттеринг артист IG/cengdukei -тэй хамтран бид сэтгэлээн шингээн урлан үүтгэв❤\n🩵Be Creative✨",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 9,
+      "createdAt": "2025-01-09T14:57:11.810Z",
+      "updatedAt": "2026-12-01T11:34:45.898Z"
+    },
+    {
+      "id": 585291,
+      "slug": "ogloonii-tsai-stiker-khuudas-585291",
+      "name": "🍪☕Өглөөний цай🍵🥖 стикер хуудас",
+      "sku": "EG3-585291",
+      "categoryId": 16470,
+      "categoryIds": [
+        16470,
+        16462
+      ],
+      "rootCategoryId": 16462,
+      "rootCategoryIds": [
+        16462
+      ],
+      "categoryName": "Стикер хуудсууд",
+      "vibeKey": "stickers",
+      "price": 8000,
+      "salePrice": 6400,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/82863629-4391-4921-ab1b-55a2a6d8e730.png"
+      ],
+      "shortDescription": "Залуу артист М.Маралмаагийн \"Өглөөний цай\" стикер хуудас\n🌆Гадаргууны бүрэлттэй\n🌆Шууд хуулаад наах зориулттай\n🌆Бүх гадаргуун дээр наагдана.\n🌆Стикер бүрийн харьцаа 2.5см-4.5см хэмжээтэй",
+      "description": "⚠️АНХААРУУЛГА: \"Стикер хуудас\" цуврал бүтээгдэхүүнтэй холбоотой бүх бичвэр, тайпографикүүд, зургууд нь Монгол улсын \"Зохиогчийн эрх болон түүнд хамаарах эрхийн тухай хууль\"-иар хамгаалагдсан бөгөөд зохиогчийн бүх эрх нь \"EGUL3 Creative Studio\" ХХК-д хадгалагдана. Эрх эзэмшигчийн зөвшөөрөлгүйгээр ашиглахыг хуулиар хориглоно!",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 3,
+      "createdAt": "2025-01-08T17:23:59.441Z",
+      "updatedAt": "2026-11-26T09:28:04.513Z"
+    },
+    {
+      "id": 570533,
+      "slug": "sanaagaa-bodit-bolgo-a5-devter-570533",
+      "name": "Санаагаа Бодит Болго | А5 дэвтэр",
+      "sku": "EG3-570533",
+      "categoryId": 16463,
+      "categoryIds": [
+        16463,
+        81568
+      ],
+      "rootCategoryId": 16463,
+      "rootCategoryIds": [
+        16463
+      ],
+      "categoryName": "📒ДЭВТЭР📒",
+      "vibeKey": "notebooks",
+      "price": 9000,
+      "salePrice": 7200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/f93ef1e8-f7c5-4361-8d4a-b556d82fdfa3.jpg"
+      ],
+      "shortDescription": "🩵JoEscribo📸 (A5) дэвтэр нь,\n🌟 Дэвтэр нь 72 нүүртэй\n🌟 Цэгтэй &amp; цулгай хосолсон\n🌟 Шаргал цаастай\n🌟 Бужо хөтлөхөд хамгийн тохирсон A5 хэмжээтэй\n🌟 Дэвтэр бүр 180 хэм бүтэн дэлгэгдэнэ\nЛеттеринг артист IG/cengdukei -тэй хамтран бид сэтгэлээн шингээн урлан үүтгэв❤\n🩵Be Creative✨",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 7,
+      "createdAt": "2024-12-11T17:17:57.361Z",
+      "updatedAt": "2026-12-01T11:34:33.028Z"
+    },
+    {
+      "id": 511932,
+      "slug": "ugtei-dan-stikeruud-shirkhegeer-511932",
+      "name": "🆕Үгтэй дан стикерүүд🆕 ✨ширхэгээр✨",
+      "sku": "EG3-511932",
+      "categoryId": 16468,
+      "categoryIds": [
+        16468,
+        135974,
+        16462
+      ],
+      "rootCategoryId": 16462,
+      "rootCategoryIds": [
+        16462
+      ],
+      "categoryName": "Стикер багцууд",
+      "vibeKey": "stickers",
+      "price": 1000,
+      "salePrice": 800,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/9c1980b8-b64b-4ef7-967f-c6da1200d068.jpg"
+      ],
+      "shortDescription": "🌺Леттерингээр бичсэн таныг эгдүүрүүлэх стикерүүд🌺",
+      "description": "Бүх стикерүүд нь,\n🌟Бүрэн зүсэлттэй\n🌟Гадаргууны бүрэлттэй\n🌟Ямар ч гадаргуу дээр наахад тохиромжтой\n🌟Өдөр бүр харж мотивацлагдахаар хөөрхөн стикерүүд\n🌟 Стикер бүрийн хэмжээ нь 5.5см-6.5см хэмжээтэй",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 55,
+      "createdAt": "2024-07-29T16:33:32.906Z",
+      "updatedAt": "2025-10-16T09:08:03.842Z"
+    },
+    {
+      "id": 507539,
+      "slug": "nertei-stiker-507539",
+      "name": "Нэртэй стикер",
+      "sku": "EG3-507539",
+      "categoryId": 113837,
+      "categoryIds": [
+        113837,
+        113838
+      ],
+      "rootCategoryId": 113837,
+      "rootCategoryIds": [
+        113837
+      ],
+      "categoryName": "🛒ЗАХИАЛГА🛍️",
+      "vibeKey": "stickers",
+      "price": 15000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/b132439b-1997-450c-a438-2402fc011dc8.jpg",
+        "https://cdn.zochil.shop/e59413c2-c81c-4b2f-832a-8a94bbf8d809.jpg",
+        "https://cdn.zochil.shop/f7709be9-a58c-4777-a2ed-aa286825649f.jpg"
+      ],
+      "shortDescription": "🌸НЭРТЭЙ СТИКЕРЭЭ ЗАХИАЛААРАЙ✨\nХүссэн нэрээ стикер болгох боломжтой. Гол нь леттерингээр бичсэн гоё нэртэй. Энгийн бүрэлттэй эсхүл усны хамгаалалттай 2 төрлөөс сонгох боломжтой.\n🔥Юунд ашиглах вэ?\n✨Цэцэрлэгийн салан бамбаруушуудын бүх юман дээр наагаад орхивол юмаа хольж солихгүй, алдахгүй. Бас 1-р ангийн бяцхануудын үзэг бал, ном дэвтэр дээр наачихаж бас болно ✨",
+      "description": "ЗАХИАЛГА ӨГӨХ ЗААВАР\n2 сонголтоос өөрийн хүсч буйг сонгоод \"Захиалах\" товч дээр дарна\nЗахиалгаа хүргэлтээр авах бол \"Хүргэлтийн мэдээлэл\"-ээ бүрэн бичээрэй. Хүргэлт 6500₮. Дэлгүүрээс авах бол \"Очих\" гэж бичээрэй.\nЗахиалгаар хэвлүүлэх НЭРЭЭ \"Нэмэлт мэдээлэл\" хэсэгт бичнэ үү.\n\"Төлбөр төлөх\" товчийг дарж Qpay-г сонгон зааврын дагуу төлбөрөө төлснөөр таны захиалга баталгаажна.\n\nСАНАМЖ\nЗахиалга тань төлбөрөө төлж баталгаажуулснаас хойш 2 хоногт бэлэн болохыг анхаарна уу. Бэлэн болсны дараа хүргэлтэнд гарах буюу очиж авахыг сонгосон бол EGUL3 дэлгүүрээс захиалгаа авна.",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": true,
+      "isOnSale": false,
+      "verifiedOrderCount": 7,
+      "createdAt": "2024-07-21T07:07:13.694Z",
+      "updatedAt": "2026-10-28T06:01:27.329Z"
+    },
+    {
+      "id": 426923,
+      "slug": "odoo-l-chinii-a5-devter-426923",
+      "name": "Одоо л чиний | А5 дэвтэр",
+      "sku": "EG3-426923",
+      "categoryId": 16463,
+      "categoryIds": [
+        16463,
+        81568
+      ],
+      "rootCategoryId": 16463,
+      "rootCategoryIds": [
+        16463
+      ],
+      "categoryName": "📒ДЭВТЭР📒",
+      "vibeKey": "notebooks",
+      "price": 9000,
+      "salePrice": 7200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/c4328d49-a315-4280-8b3c-15ede915a0e2.jpg"
+      ],
+      "shortDescription": "🩵JoEscribo📸 (A5) дэвтэр нь,\n🌟 Дэвтэр нь 72 нүүртэй\n🌟 Цэгтэй &amp; цулгай хосолсон\n🌟 Цагаан цаастай\n🌟 Бужо хөтлөхөд хамгийн тохирсон A5 хэмжээтэй\n🌟 Дэвтэр бүр 180 хэм бүтэн дэлгэгдэнэ\nЛеттеринг артист IG/cengdukei -тэй хамтран бид сэтгэлээн шингээн урлан үүтгэв❤\n🩵Be Creative✨",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 12,
+      "createdAt": "2024-02-01T05:42:29.177Z",
+      "updatedAt": "2026-12-01T11:34:23.418Z"
+    },
+    {
+      "id": 425208,
+      "slug": "sain-zuil-a5-devter-425208",
+      "name": "Сайн Зүйл | A5 дэвтэр",
+      "sku": "EG3-425208",
+      "categoryId": 16463,
+      "categoryIds": [
+        16463,
+        81568
+      ],
+      "rootCategoryId": 16463,
+      "rootCategoryIds": [
+        16463
+      ],
+      "categoryName": "📒ДЭВТЭР📒",
+      "vibeKey": "notebooks",
+      "price": 9000,
+      "salePrice": 7200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/9a1499fd-fc74-4b06-86fc-37bcf27ffbc3.jpg"
+      ],
+      "shortDescription": "🩵А5 дэвтэр нь,\n🌟 Дэвтэр нь 72 нүүртэй\n🌟 Цэгтэй, цулгай хосолсон\n🌟 Шаргал цаастай\n🌟 Бужо хөтлөхөд хамгийн тохирсон A5 хэмжээтэй\n🌟 Дэвтэр бүр 180 хэм бүтэн дэлгэгдэнэ\nЛеттеринг артист IG/cengdukei -тэй хамтран бид сэтгэлээн шингээн урлан үүтгэв❤\n🩵Be Creative✨",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 11,
+      "createdAt": "2024-01-26T11:31:17.998Z",
+      "updatedAt": "2026-12-01T11:34:05.067Z"
+    },
+    {
+      "id": 425207,
+      "slug": "goo-uzesgelen-a5-devter-425207",
+      "name": "Гоо үзэсгэлэн | A5 дэвтэр",
+      "sku": "EG3-425207",
+      "categoryId": 16463,
+      "categoryIds": [
+        16463,
+        81568
+      ],
+      "rootCategoryId": 16463,
+      "rootCategoryIds": [
+        16463
+      ],
+      "categoryName": "📒ДЭВТЭР📒",
+      "vibeKey": "notebooks",
+      "price": 9000,
+      "salePrice": 7200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/8808ca92-4084-4ed2-9f32-54d6418ad383.jpg"
+      ],
+      "shortDescription": "🩵А5 дэвтэр нь,\n🌟 Дэвтэр нь 72 нүүртэй\n🌟 Цэгтэй, цулгай хосолсон\n🌟 Шаргал цаастай\n🌟 Бужо хөтлөхөд хамгийн тохирсон A5 хэмжээтэй\n🌟 Дэвтэр бүр 180 хэм бүтэн дэлгэгдэнэ\nЛеттеринг артист IG/cengdukei -тэй хамтран бид сэтгэлээн шингээн урлан үүтгэв❤\n🩵Be Creative✨",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 4,
+      "createdAt": "2024-01-26T11:31:17.998Z",
+      "updatedAt": "2026-11-24T01:07:25.383Z"
+    },
+    {
+      "id": 422837,
+      "slug": "khussen-ug-zakhialgyn-jaaz-422837",
+      "name": "ХҮССЭН ҮГ - Захиалгын жааз",
+      "sku": "EG3-422837",
+      "categoryId": 72162,
+      "categoryIds": [
+        72162,
+        16460
+      ],
+      "rootCategoryId": 16460,
+      "rootCategoryIds": [
+        16460
+      ],
+      "categoryName": "💟Леттерингтэй жаазнууд🖼️",
+      "vibeKey": "custom",
+      "price": 100000,
+      "salePrice": 85000,
+      "discountPercent": 15,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/29601bff-f977-4e1e-a60f-990eb3880c75.jpg"
+      ],
+      "shortDescription": "Хүссэн үгээ бичүүлэх боломжтой леттерингтэй жаазны үйлчилгээ\n🩵Жааз нь А3 хэмжээтэй байна\n✨Та 40-50 үг бичүүлэх боломжтой\n🩵Үгс нь леттерингийн тигээр, гараар бичигдэнэ\n🔥Захиалга нь баталгаажснаас хойш 2 хоногт бэлэн болно",
+      "description": "ЗАХИАЛГА ӨГӨХ ЗААВАР\n\"Захиалах\" товч дээр дарна\n\"Хүргэлтийн мэдээлэл\"-ээ бүрэн бичнэ\n\"Нэмэлт мэдээлэл\" хэсэгт та \"өөрийн бичүүлэхийг хүссэн\" үгсээ бичнэ. 40-50 үг бичүүлэх боломжтой.\n\"Төлбөр төлөх\" товчийг дарж Qpay эсхүл Дансаар шилжүүлэх сонголтоос аль нэгийг сонгон зааврын дагуу төлбөрөө төлснөөр таны захиалга баталгаажна.\n\nСАНАМЖ\nЗахиалга тань төлбөрөө төлж баталгаажуулснаас хойш 2 хоногт бэлэн болохыг анхаарна уу.",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": true,
+      "isOnSale": true,
+      "verifiedOrderCount": 2,
+      "createdAt": "2024-01-19T07:08:45.644Z",
+      "updatedAt": "2026-02-13T04:22:42.315Z"
+    },
+    {
+      "id": 422835,
+      "slug": "polaroid-zurag-422835",
+      "name": "🎞️Поларойд зураг📷",
+      "sku": "EG3-422835",
+      "categoryId": 113837,
+      "categoryIds": [
+        113837,
+        252161
+      ],
+      "rootCategoryId": 113837,
+      "rootCategoryIds": [
+        113837
+      ],
+      "categoryName": "🛒ЗАХИАЛГА🛍️",
+      "vibeKey": "custom",
+      "price": 12500,
+      "salePrice": 11250,
+      "discountPercent": 10,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/c075cc03-2095-4ec2-88ce-db317ea19504.jpg"
+      ],
+      "shortDescription": "🖼️Өөрийн хүссэн 12 зургаа поларойд темплейтээр хэвлүүлээрэй📸\n- Зургууд нь 6.5см х 7см хэмжээтэй\n- Фото цаасан дээр чанартай хэвлэл\n- Захиалаад хүргүүлэх боломжтой\n👇ЗАХИАЛАХ ЗААВРЫГ УНШААРАЙ👇",
+      "description": "ЗАХИАЛГА ӨГӨХ ЗААВАР\n\"Захиалах\" товч дээр дарна\nЗахиалгаа хүргэлтээр авах бол \"Хүргэлтийн мэдээлэл\"-ээ бүрэн бичээрэй. Хүргэлт 6500₮. Дэлгүүрээс авах бол \"Дэлгүүрээс очиж авах\" сонголтыг сонгоорой.\n\"Төлбөр төлөх\" товчийг дарж Qpay эсхүл Дансаар шилжүүлэх сонголтоос аль нэгийг сонгон зааврын дагуу төлбөрөө төлснөөр таны захиалга баталгаажна.\nӨөрийн сонгосон 12 зургаа info@egul3.com мейл рүү илгээнэ. Илгээхдээ SUBJECT дээр нь BVW**** үсгээр эхэлсэн ЗАХИАЛГЫН ДУГААРАА бичнэ үү.\n\nСАНАМЖЗахиалга тань төлбөрөө төлж баталгаажуулснаас хойш 2 хоногт бэлэн болохыг анхаарна уу. Бэлэн болсны дараа хүргэлтэнд гарах буюу очиж авахыг сонгосон бол EGUL3 дэлгүүрээс захиалгаа авна.",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": true,
+      "isOnSale": true,
+      "verifiedOrderCount": 17,
+      "createdAt": "2024-01-19T06:58:57.936Z",
+      "updatedAt": "2026-02-06T02:03:38.404Z"
+    },
+    {
+      "id": 363662,
+      "slug": "i-mongolia-stiker-khuudas-363662",
+      "name": "\"I♥️Mongolia\" стикер хуудас",
+      "sku": "EG3-363662",
+      "categoryId": 16470,
+      "categoryIds": [
+        16470,
+        16462,
+        16470
+      ],
+      "rootCategoryId": 16462,
+      "rootCategoryIds": [
+        16462
+      ],
+      "categoryName": "Стикер хуудсууд",
+      "vibeKey": "stickers",
+      "price": 8000,
+      "salePrice": 6400,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/0029857c-75a5-4c11-ba9e-56e113459db6.jpg"
+      ],
+      "shortDescription": "2 төрлийн загвараас сонгох боломжтой✨",
+      "description": "Үг, зургаас бүрдэх стикер хуудас\n🌸Гадаргууны бүрэлттэй\n🌸Шууд хуулаад наах зориулттай\n🌸Бүх гадаргуун дээр наагдана.\n🌸Стикер бүрийн харьцаа 2.5см-4.5см хэмжээтэй\n\n⚠️АНХААРУУЛГА: \"Стикер хуудас\" цуврал бүтээгдэхүүнтэй холбоотой бүх бичвэр, тайпографикүүд, зургууд нь Монгол улсын \"Зохиогчийн эрх болон түүнд хамаарах эрхийн тухай хууль\"-иар хамгаалагдсан бөгөөд зохиогчийн бүх эрх нь \"EGUL3 Creative Studio\" ХХК-д хадгалагдана. Эрх эзэмшигчийн зөвшөөрөлгүйгээр ашиглахыг хуулиар хориглоно!",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 5,
+      "createdAt": "2023-08-08T16:39:45.109Z",
+      "updatedAt": "2026-11-26T09:28:27.500Z"
+    },
+    {
+      "id": 338771,
+      "slug": "uuttai-stiker-bagts-338771",
+      "name": "Ууттай стикер багц",
+      "sku": "EG3-338771",
+      "categoryId": 113838,
+      "categoryIds": [
+        113838,
+        113837
+      ],
+      "rootCategoryId": 113837,
+      "rootCategoryIds": [
+        113837
+      ],
+      "categoryName": "🛍️Захиалгын стикер🔖",
+      "vibeKey": "stickers",
+      "price": 4350,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/faae8f10-afb3-45a2-af0e-e3515498b455.jpg"
+      ],
+      "shortDescription": "5.5см хүртэл хэмжээтэй, хэлбэрийн дагуу бүтэн зүсэлттэй, ууттай 10 ширхэг стикер багцын үйлчилгээ, стикерийн тоог нэмж болно. Нэг стикер 400₮",
+      "description": "Захиалгын стикерүүд нь,\n🟡 Өнгөлөг\n🟡 Гадуураа бүрэлттэй \n🟡 Зургийн хэлбэрийн дагуу зүсэлттэй \n⏳Бэлэн болох хугацаа: 1-3 хоног\n🧑🏻‍💻Захиалагч эх тус бүрээ .png (background-гүй), .psd өргөтгөлтэйгээр бэлдэж өгнө. Та эхээ бэлдэж мейл рүү илгээгээд чат бичээрэй🔥🤟\n✉️И-мейл: info@egul3.com",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": true,
+      "isOnSale": false,
+      "verifiedOrderCount": 4,
+      "createdAt": "2023-05-02T10:48:40.804Z",
+      "updatedAt": "2026-04-23T09:43:43.595Z"
+    },
+    {
+      "id": 322543,
+      "slug": "belgiin-khairtsag-322543",
+      "name": "🎁Бэлгийн хайрцаг🌸",
+      "sku": "EG3-322543",
+      "categoryId": 16460,
+      "categoryIds": [
+        16460,
+        72161,
+        16460
+      ],
+      "rootCategoryId": 16460,
+      "rootCategoryIds": [
+        16460
+      ],
+      "categoryName": "🎈СУВИНЕР💌",
+      "vibeKey": "gifts",
+      "price": 6000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/90322c55-b4a4-413d-95b7-1027109f600d.jpg"
+      ],
+      "shortDescription": "Манайхаас худалдан авсан бүтээгдэхүүнүүдээ хийгээд бэлэглэх боломжтой \"Бэлгийн хоосон хайрцаг\"",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": false,
+      "verifiedOrderCount": 9,
+      "createdAt": "2023-03-07T08:24:52.865Z",
+      "updatedAt": "2025-11-23T16:48:58.581Z"
+    },
+    {
+      "id": 315995,
+      "slug": "zakhialgyn-a6-devter-khatuu-khavtastai-315995",
+      "name": "Захиалгын А6 дэвтэр (Хатуу хавтастай)",
+      "sku": "EG3-315995",
+      "categoryId": 113839,
+      "categoryIds": [
+        113839,
+        113837
+      ],
+      "rootCategoryId": 113837,
+      "rootCategoryIds": [
+        113837
+      ],
+      "categoryName": "🛍️Захиалгын дэвтэр📒",
+      "vibeKey": "notebooks",
+      "price": 30000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [],
+      "shortDescription": "",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": true,
+      "isOnSale": false,
+      "verifiedOrderCount": 0,
+      "createdAt": "2023-02-04T03:56:41.833Z",
+      "updatedAt": "2026-12-08T06:22:38.409Z"
+    },
+    {
+      "id": 311183,
+      "slug": "torson-odor-il-zakhidal-311183",
+      "name": "\"Төрсөн Өдөр\" ил захидал",
+      "sku": "EG3-311183",
+      "categoryId": 62502,
+      "categoryIds": [
+        62502
+      ],
+      "rootCategoryId": 16460,
+      "rootCategoryIds": [
+        16460
+      ],
+      "categoryName": "Ил захидлууд",
+      "vibeKey": "gifts",
+      "price": 2000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/ee9bd606-ac06-4eb0-b608-75dc49c2a822.jpg"
+      ],
+      "shortDescription": "Танд урам, хайр, сэдэлжүүлэлт, тайтгарал өгдөг \"EGUL3 Ил Захидлууд\"Танд урам, хайр, сэдэлжүүлэлт, тайтгарал өгдөг \"EGUL3 Ил Захидлууд\"",
+      "description": "✨EGUL3 Ил Захидлууд нь,\n- Гоё ганган леттеринг үгсээр чимсэн\n- Ардаа үг бичих хэсэгтэй\n- Марк наах боломжтой\n- Таныг, таны хайртай хүмүүсийг жаргалтай болгоно",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": false,
+      "verifiedOrderCount": 5,
+      "createdAt": "2023-01-19T05:33:46.642Z",
+      "updatedAt": "2026-11-26T09:14:51.747Z"
+    },
+    {
+      "id": 275660,
+      "slug": "uram-zorigt-ugtei-stiker-bagts-275660",
+      "name": "✨УРАМ ЗОРИГТ🫰 үгтэй стикер багц",
+      "sku": "EG3-275660",
+      "categoryId": 16468,
+      "categoryIds": [
+        16468,
+        16462,
+        16468,
+        16461
+      ],
+      "rootCategoryId": 16462,
+      "rootCategoryIds": [
+        16462,
+        16461
+      ],
+      "categoryName": "Стикер багцууд",
+      "vibeKey": "stickers",
+      "price": 9000,
+      "salePrice": 7200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/e97fb568-26cc-4ebf-9661-6d0dcc905f99.jpg"
+      ],
+      "shortDescription": "✨Урам Зоригт үгстэй стикерний цуглуулга (11 стикер)🫰",
+      "description": "Үгтэй стикерний цуглуулга. Нийт 11 үгээс бүрдсэн.\n🌟11 үгтэй стикертэй\n🌟Бүрэн зүсэлттэй\n🌟Гадаргууны бүрэлттэй\n🌟Ямар ч гадаргуу дээр наахад тохиромжтой\n🌟Өдөр бүр харж мотивацлагдахаар хөөрхөн стикерүүд\n🌟 Стикер бүрийн хэмжээ нь 5.0-5.5см хэмжээтэй\n🌸Зураг дээрх үгүүд нэг багц болно🌸",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 36,
+      "createdAt": "2022-09-05T06:13:40.024Z",
+      "updatedAt": "2025-10-16T09:08:03.842Z"
+    },
+    {
+      "id": 275657,
+      "slug": "egduutei-ugtei-stiker-bagts-275657",
+      "name": "🍓ЭГДҮҮТЭЙ❤️ үгтэй стикер багц",
+      "sku": "EG3-275657",
+      "categoryId": 16468,
+      "categoryIds": [
+        16468,
+        16462,
+        16468,
+        16461
+      ],
+      "rootCategoryId": 16462,
+      "rootCategoryIds": [
+        16462,
+        16461
+      ],
+      "categoryName": "Стикер багцууд",
+      "vibeKey": "stickers",
+      "price": 9000,
+      "salePrice": 7200,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/e205a18b-4c10-4991-b2d4-0c4a5fe36916.jpg"
+      ],
+      "shortDescription": "❤️Эгдүүтэй үгстэй стикерний цуглуулга (11 стикер)🍓",
+      "description": "Үгтэй стикерний цуглуулга. Нийт 11 үгээс бүрдсэн.\n🌟11 үгтэй стикертэй\n🌟Бүрэн зүсэлттэй\n🌟Гадаргууны бүрэлттэй\n🌟Ямар ч гадаргуу дээр наахад тохиромжтой\n🌟Өдөр бүр харж мотивацлагдахаар хөөрхөн стикерүүд\n🌟 Стикер бүрийн хэмжээ нь 5.0-5.5см хэмжээтэй\n🌸Зураг дээрх үгүүд нэг багц болно🌸",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 18,
+      "createdAt": "2022-09-05T06:07:04.609Z",
+      "updatedAt": "2025-10-16T09:08:03.842Z"
+    },
+    {
+      "id": 222194,
+      "slug": "duryn-10-stikertei-bagts-222194",
+      "name": "Дурын 10 стикертэй багц",
+      "sku": "EG3-222194",
+      "categoryId": 113838,
+      "categoryIds": [
+        113838,
+        113837
+      ],
+      "rootCategoryId": 113837,
+      "rootCategoryIds": [
+        113837
+      ],
+      "categoryName": "🛍️Захиалгын стикер🔖",
+      "vibeKey": "stickers",
+      "price": 9000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/aa9c992c-0c3e-4277-b01a-179076f29641.jpg"
+      ],
+      "shortDescription": "Дурын хүссэн 10 зургаа стикер болгон хэвлүүлэх боломжтой. Дээд хэмжээ 5.5см, зургийн хэлбэрийн дагуу бүтэн зүсэлттэй, бүрэлттэй. Хэвлүүлэх доод лимитгүй. 10ш бол 9000₮, 20ш бол 18000₮ гэх мэт.",
+      "description": "Захиалгын стикерүүд нь,\n🟡 Өнгөлөг\n 🟡 Гадуураа бүрэлттэй\n🟡 Зургийн хэлбэрийн дагуу зүсэлттэй\n⏳Бэлэн болох хугацаа: 1-3 хоног\n🧑🏻‍💻Захиалагч эх тус бүрээ .png (background-гүй), .psd өргөтгөлтэйгээр бэлдэж өгнө. Та эхээ бэлдэж мейл рүү илгээгээд чат бичээрэй🔥🤟 \n✉️И-мейл: info@egul3.com",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": true,
+      "isOnSale": false,
+      "verifiedOrderCount": 18,
+      "createdAt": "2022-04-06T16:23:40.715Z",
+      "updatedAt": "2026-04-23T09:47:05.404Z"
+    },
+    {
+      "id": 222188,
+      "slug": "stiker-khuudas-12-5cm-18cm-222188",
+      "name": "Стикер хуудас 12.5cm * 18cm",
+      "sku": "EG3-222188",
+      "categoryId": 113837,
+      "categoryIds": [
+        113837,
+        113838
+      ],
+      "rootCategoryId": 113837,
+      "rootCategoryIds": [
+        113837
+      ],
+      "categoryName": "🛒ЗАХИАЛГА🛍️",
+      "vibeKey": "stickers",
+      "price": 3950,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/c86e1fdb-bc61-47be-928e-080f08676ff2.jpg"
+      ],
+      "shortDescription": "12.5см*18см хэмжээнд ихдээ 12ш стикер багтах стикер хуудас. Стикер хуудас нь бүрэлттэй, хагас зүсэлттэй (kiss-cut). Захиалагчийн өгсөн эх бэлтгэлээр хэвлэлийг гүйцэтгэнэ. 1 хуудас 3950₮, багадаа 30 хуудасны захиалга авна.",
+      "description": "Захиалгын стикерүүд нь,\n🟡 Өнгөлөг\n🟡 Гадуураа бүрэлттэй \n🟡 Зургийн хэлбэрийн дагуу зүсэлттэй \n⏳Бэлэн болох хугацаа: 1-3 хоног\n🧑🏻‍💻Захиалагч эх тус бүрээ .png (background-гүй), .psd өргөтгөлтэйгээр бэлдэж өгнө. Та эхээ бэлдэж мейл рүү илгээгээд чат бичээрэй🔥🤟 \n✉️И-мейл: info@egul3.com",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": true,
+      "isOnSale": false,
+      "verifiedOrderCount": 0,
+      "createdAt": "2022-04-06T16:21:37.183Z",
+      "updatedAt": "2025-04-25T09:33:34.824Z"
+    },
+    {
+      "id": 222178,
+      "slug": "dan-stiker-222178",
+      "name": "Дан стикер",
+      "sku": "EG3-222178",
+      "categoryId": 113837,
+      "categoryIds": [
+        113837,
+        113838
+      ],
+      "rootCategoryId": 113837,
+      "rootCategoryIds": [
+        113837
+      ],
+      "categoryName": "🛒ЗАХИАЛГА🛍️",
+      "vibeKey": "stickers",
+      "price": 400,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/64d6e47c-9b12-400f-aec0-abfc817f2e9f.jpg",
+        "https://cdn.zochil.shop/13046a2b-21ec-4e2e-8f3a-81e09005ae25.jpg"
+      ],
+      "shortDescription": "5.5 см хүртэл хэмжээтэй, бүрэлттэй, зургийн хэлбэрийн дагуу бүтэн зүсэлттэй стикер. Дурын зургаараа хэвлүүлэх боломжтой. 1 зургийг 50ш-ээс дээш, 1ш нь 400₮.",
+      "description": "Захиалгын стикерүүд нь,\n🟡 Өнгөлөг\n🟡 Гадуураа бүрэлттэй \n🟡 Зургийн хэлбэрийн дагуу зүсэлттэй \n⏳Бэлэн болох хугацаа: 1-3 хоног\n🧑🏻‍💻Захиалагч эх тус бүрээ .png (background-гүй), .psd өргөтгөлтэйгээр бэлдэж өгнө. Та эхээ бэлдэж мейл рүү илгээгээд чат бичээрэй🔥🤟 \n\n✉️И-мейл: info@egul3.com",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": true,
+      "isOnSale": false,
+      "verifiedOrderCount": 11,
+      "createdAt": "2022-04-06T16:17:54.818Z",
+      "updatedAt": "2025-04-25T09:37:11.155Z"
+    },
+    {
+      "id": 194254,
+      "slug": "khair-zakhiany-bagts-194254",
+      "name": "💕Хайр💕 захианы багц",
+      "sku": "EG3-194254",
+      "categoryId": 164760,
+      "categoryIds": [
+        164760,
+        16460,
+        62500,
+        93493
+      ],
+      "rootCategoryId": 164760,
+      "rootCategoryIds": [
+        164760,
+        16460
+      ],
+      "categoryName": "EGUL3 Creative Studio",
+      "vibeKey": "gifts",
+      "price": 4000,
+      "salePrice": 3000,
+      "discountPercent": 25,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/efeb9f7e-2076-4920-8896-95a7db7cd759.jpg"
+      ],
+      "shortDescription": "Хайртай хүндээ сэтгэлийн үгээ бичиж өгөх 💕Хайр💕 захианы багц",
+      "description": "💕Хайр💕 захианы багц нь,\n💕2 дугтуйтай, хэмжээс 11смх20см\n💕3 хуудас захианы цаастай",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 13,
+      "createdAt": "2022-02-07T09:50:23.645Z",
+      "updatedAt": "2025-10-16T09:07:50.173Z"
+    },
+    {
+      "id": 183525,
+      "slug": "love-yourself-il-zakhidluud-3sh-183525",
+      "name": "\"Love Yourself\" ил захидлууд 3ш",
+      "sku": "EG3-183525",
+      "categoryId": 62502,
+      "categoryIds": [
+        62502,
+        62500,
+        16460
+      ],
+      "rootCategoryId": 16460,
+      "rootCategoryIds": [
+        16460
+      ],
+      "categoryName": "Ил захидлууд",
+      "vibeKey": "gifts",
+      "price": 5500,
+      "salePrice": 4125,
+      "discountPercent": 25,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/4d0990ee-a762-4574-bdce-a667a32463b3.jpg"
+      ],
+      "shortDescription": "Танд урам, хайр, сэдэлжүүлэлт, тайтгарал өгдөг \"EGUL3 Ил Захидлууд\"",
+      "description": "✨EGUL3 Ил Захидлууд нь,\n- Гоё ганган леттеринг үгсээр чимсэн\n- Ардаа үг бичих хэсэгтэй\n- Марк наах боломжтой\n- Таныг, таны хайртай хүмүүсийг жаргалтай болгоно",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 16,
+      "createdAt": "2022-01-06T08:43:08.822Z",
+      "updatedAt": "2026-11-26T09:15:51.658Z"
+    },
+    {
+      "id": 148050,
+      "slug": "nandin-ugs-letteringtei-jaaz-148050",
+      "name": "Нандин үгс - Леттерингтэй жааз",
+      "sku": "EG3-148050",
+      "categoryId": 16460,
+      "categoryIds": [
+        16460,
+        72162
+      ],
+      "rootCategoryId": 16460,
+      "rootCategoryIds": [
+        16460
+      ],
+      "categoryName": "🎈СУВИНЕР💌",
+      "vibeKey": "custom",
+      "price": 80000,
+      "salePrice": 68000,
+      "discountPercent": 15,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/a44df89f-a260-4ceb-bb8e-d07a90f918c3.jpg",
+        "https://cdn.zochil.shop/c3f5e7ad-8851-4dfe-a314-de9793d6b90f.jpg",
+        "https://cdn.zochil.shop/b019661d-a7d6-4bc7-9e19-2a7917fde64a.jpg"
+      ],
+      "shortDescription": "Нандин үгс - Леттерингтэй А3 жааз//Уг бүтээгдэхүүнийг зөвхөн www.EGUL3.com сайтаар худалдаална.",
+      "description": "Өрх гэр, өрөө тасалгаанд өнгө нэмэх урмын үгстэй тайпо жаазнуудыг бид санал болгож байна.\nЛеттерингтэй Жааз нь,\n- 32х42 см буюу А3 хэмжээтэй\n- Леттерингээр гараар бичсэн бичвэртэй\n- Урам зориг, аз жаргал бэлэглэх үгстэй\n\n⚠️АНХААРУУЛГА: \"Леттеринг жааз\" бүтээгдэхүүнтэй холбоотой бүх бичвэр, тайпографикүүд нь Монгол улсын \"Зохиогчийн эрх болон түүнд хамаарах эрхийн тухай хууль\"-иар хамгаалагдсан бөгөөд зохиогчийн бүх эрх нь \"EGUL3 Creative Studio\" ХХК-д хадгалагдана. Эрх эзэмшигчийн зөвшөөрөлгүйгээр ашиглахыг хуулиар хориглоно!",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 9,
+      "createdAt": "2021-10-22T06:31:20.355Z",
+      "updatedAt": "2026-02-13T04:23:16.046Z"
+    },
+    {
+      "id": 147431,
+      "slug": "shine-geriin-erool-letteringtei-jaaz-147431",
+      "name": "Шинэ гэрийн ерөөл - Леттерингтэй жааз",
+      "sku": "EG3-147431",
+      "categoryId": 16460,
+      "categoryIds": [
+        16460,
+        72162
+      ],
+      "rootCategoryId": 16460,
+      "rootCategoryIds": [
+        16460
+      ],
+      "categoryName": "🎈СУВИНЕР💌",
+      "vibeKey": "custom",
+      "price": 80000,
+      "salePrice": 68000,
+      "discountPercent": 15,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/245b22da-8e0b-4575-994d-8b84c5bebe82.jpg"
+      ],
+      "shortDescription": "Шинэ гэрийн ерөөл - Леттерингтэй А3 жааз//Уг бүтээгдэхүүнийг зөвхөн www.EGUL3.com сайтаар худалдаална.",
+      "description": "Өрх гэр, өрөө тасалгаанд өнгө нэмэх урмын үгстэй тайпо жаазнуудыг бид санал болгож байна.\nТайпоЖааз нь,\n- 32х42 см буюу А3 хэмжээтэй\n- Леттерингээр гараар бичсэн бичвэртэй\n- Бичвэр дээрх үг нь \"Өрдсөн гал тань бадамлан асч, Өргөө ч гэр тань жаргалаар бялхаг\"\n\n⚠️АНХААРУУЛГА: \"Леттеринг жааз\" бүтээгдэхүүнтэй холбоотой бүх бичвэр, тайпографикүүд нь Монгол улсын \"Зохиогчийн эрх болон түүнд хамаарах эрхийн тухай хууль\"-иар хамгаалагдсан бөгөөд зохиогчийн бүх эрх нь \"EGUL3 Creative Studio\" ХХК-д хадгалагдана. Эрх эзэмшигчийн зөвшөөрөлгүйгээр ашиглахыг хуулиар хориглоно!",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 4,
+      "createdAt": "2021-10-20T07:45:37.084Z",
+      "updatedAt": "2026-02-13T04:23:29.568Z"
+    },
+    {
+      "id": 132518,
+      "slug": "kanji-brush-pen-132518",
+      "name": "KANJI Brush Pen",
+      "sku": "EG3-132518",
+      "categoryId": 16474,
+      "categoryIds": [
+        16474,
+        62401,
+        16464
+      ],
+      "rootCategoryId": 16464,
+      "rootCategoryIds": [
+        16464,
+        62401
+      ],
+      "categoryName": "✒️Бийрэн үзэг🖌",
+      "vibeKey": "lettering",
+      "price": 6500,
+      "salePrice": 6175,
+      "discountPercent": 5,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/63c8c0bd-17f2-4afc-8900-1979ea41d687.jpg"
+      ],
+      "shortDescription": "✏Бужочдын хамгийн хэрэгтэй зэвсэг🖋 - Сайжруулсан зөөлөн хошуутай Kanji Brush Pen",
+      "description": "🖌Нарийн болон Бүдүүн хошууны сонголттой\n🖌Леттеринг бичиж боломжтой\n🖌Kanji Brush нь хар өнгөний сонголттой",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 336,
+      "createdAt": "2021-09-03T03:48:00.736Z",
+      "updatedAt": "2026-12-06T10:41:21.872Z"
+    },
+    {
+      "id": 118325,
+      "slug": "ongolog-vashiteip-random-package-118325",
+      "name": "Өнгөлөг вашитейп - Random package",
+      "sku": "EG3-118325",
+      "categoryId": 16460,
+      "categoryIds": [
+        16460,
+        16462
+      ],
+      "rootCategoryId": 16460,
+      "rootCategoryIds": [
+        16460,
+        16462
+      ],
+      "categoryName": "🎈СУВИНЕР💌",
+      "vibeKey": "gifts",
+      "price": 3500,
+      "salePrice": 2800,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/cc995140-9533-4169-ba86-b6a9d476af8f.jpg"
+      ],
+      "shortDescription": "🌸Өнгөлөг вашитейпүүд - 4ш нь 1 багц🌸",
+      "description": "🌸 Random 4 ширхэг вашитейп 1 багц\n🌸 Эргээд хуулахад цавууны мөр үлдэхгүй\n🌸 Оффисоос худалдан авбал сонгох боломжтой\n🌸 Онлайнаар худалдан авбал дурын 4 ширхэгтэй 1 багцыг илгээнэ",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 13,
+      "createdAt": "2021-08-23T03:56:51.402Z",
+      "updatedAt": "2026-11-07T09:50:53.577Z"
+    },
+    {
+      "id": 57493,
+      "slug": "bayaryn-mendchilgeenuud-57493",
+      "name": "🎉Баярын🎉 мэндчилгээнүүд",
+      "sku": "EG3-57493",
+      "categoryId": 16383,
+      "categoryIds": [
+        16383,
+        7278,
+        62503,
+        62500,
+        16460
+      ],
+      "rootCategoryId": 16383,
+      "rootCategoryIds": [
+        16383,
+        7278,
+        16460
+      ],
+      "categoryName": "EGUL3 Creative Studio",
+      "vibeKey": "gifts",
+      "price": 2500,
+      "salePrice": 1875,
+      "discountPercent": 25,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/38e31c0b-0ebc-4273-a8de-58aabb0db6c0.jpg",
+        "https://cdn.zochil.shop/6675aa0d-ec83-4187-ae45-62d4f685e176.jpg",
+        "https://cdn.zochil.shop/a8fd54ad-36f2-408a-b2fb-61a733953ac1.jpg"
+      ],
+      "shortDescription": "🎉✨Леттерингээр бичсэн тэмдэглэлт баяр ёслол, баяр хүргэхдээ ашиглах гоёмсог мэндчилгээнүүд✨🎉",
+      "description": "🎉Мэндчилгээний карт нь,\n- А6 хэмжээтэй\n- Дугтуйтай\n- Үг бичих цаастай\n🇲🇳EGUL3 Мэндчилгээ - Монгол хүнд чамд зориулав🇲🇳",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 6,
+      "createdAt": "2021-03-06T11:46:04.948Z",
+      "updatedAt": "2025-10-16T09:07:50.173Z"
+    },
+    {
+      "id": 57486,
+      "slug": "egduurem-stiker-khuudas-57486",
+      "name": "🌸ЭГДҮҮРЭМ❣️ Стикер Хуудас",
+      "sku": "EG3-57486",
+      "categoryId": 16470,
+      "categoryIds": [
+        16470,
+        16462,
+        16470
+      ],
+      "rootCategoryId": 16462,
+      "rootCategoryIds": [
+        16462
+      ],
+      "categoryName": "Стикер хуудсууд",
+      "vibeKey": "stickers",
+      "price": 8000,
+      "salePrice": 6400,
+      "discountPercent": 20,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/3d86adf8-d627-4355-92d3-f5f0a2504be0.jpg"
+      ],
+      "shortDescription": "🌺Леттерингтэй Стикер Хавтгай🌺",
+      "description": "13 үгтэй стикерээс бүтэх Леттеринг стикер хавтгай.\n🌸Гадаргууны бүрэлттэй\n🌸Шууд хуулаад наах зориулттай\n🌸Бүх гадаргуун дээр наагдана.\n🌸Стикер бүрийн харьцаа 2.5см-4.5см хэмжээтэй",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 26,
+      "createdAt": "2021-03-06T11:32:55.064Z",
+      "updatedAt": "2026-11-26T09:27:28.162Z"
+    },
+    {
+      "id": 57457,
+      "slug": "aav-ba-eejid-zoriulsan-mendchilgee-57457",
+      "name": "👨🏻Аав ба Ээжид👩🏻 зориулсан мэндчилгээ",
+      "sku": "EG3-57457",
+      "categoryId": 16383,
+      "categoryIds": [
+        16383,
+        7278,
+        62503,
+        62500,
+        16460
+      ],
+      "rootCategoryId": 16383,
+      "rootCategoryIds": [
+        16383,
+        7278,
+        16460
+      ],
+      "categoryName": "EGUL3 Creative Studio",
+      "vibeKey": "gifts",
+      "price": 2500,
+      "salePrice": 1875,
+      "discountPercent": 25,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/68ddb27c-be63-4a72-b751-e8e1421130bf.jpg",
+        "https://cdn.zochil.shop/002b5b10-dfcd-4aff-8e9b-6cae4641c573.jpg",
+        "https://cdn.zochil.shop/e06d30d1-7ef7-4c20-980e-5646f566abdf.jpg"
+      ],
+      "shortDescription": "❤️Леттерингээр бичсэн \"Аав ба Ээж\"-дээ зориулах гоёмсог мэндчилгээнүүд👨🏻👩🏻",
+      "description": "🎉Мэндчилгээний карт нь,\n- А6 хэмжээтэй\n- Дугтуйтай\n- Үг бичих цаастай\n🇲🇳EGUL3 Мэндчилгээ - Монгол хүнд чамд зориулав🇲🇳",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 12,
+      "createdAt": "2021-03-06T11:12:44.973Z",
+      "updatedAt": "2025-10-16T09:07:50.173Z"
+    },
+    {
+      "id": 57455,
+      "slug": "talarkhalyn-mendchilgee-57455",
+      "name": "Талархалын мэндчилгээ",
+      "sku": "EG3-57455",
+      "categoryId": 16383,
+      "categoryIds": [
+        16383,
+        7278,
+        62503,
+        62500,
+        16460
+      ],
+      "rootCategoryId": 16383,
+      "rootCategoryIds": [
+        16383,
+        7278,
+        16460
+      ],
+      "categoryName": "EGUL3 Creative Studio",
+      "vibeKey": "gifts",
+      "price": 2500,
+      "salePrice": 1875,
+      "discountPercent": 25,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/8e1c7f64-03c5-42eb-bdbf-d7d641e4debf.jpg"
+      ],
+      "shortDescription": "🎉Мэндчилгээний карт нь,",
+      "description": "🎉Мэндчилгээний карт нь,\n- А6 хэмжээтэй\n- Дугтуйтай\n- Үг бичих цаастай\n🇲🇳EGUL3 Мэндчилгээ - Монгол хүнд чамд зориулав🇲🇳",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 1,
+      "createdAt": "2021-03-06T11:12:44.973Z",
+      "updatedAt": "2025-10-16T09:07:50.173Z"
+    },
+    {
+      "id": 57453,
+      "slug": "khairtdaa-zoriulakh-mendchilgee-57453",
+      "name": "❤️Хайртдаа❤️ зориулах мэндчилгээ",
+      "sku": "EG3-57453",
+      "categoryId": 16383,
+      "categoryIds": [
+        16383,
+        7278,
+        62503,
+        62500,
+        16460
+      ],
+      "rootCategoryId": 16383,
+      "rootCategoryIds": [
+        16383,
+        7278,
+        16460
+      ],
+      "categoryName": "EGUL3 Creative Studio",
+      "vibeKey": "gifts",
+      "price": 2500,
+      "salePrice": 1875,
+      "discountPercent": 25,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/c9408ef9-192b-4a82-85d1-c5eb20f9a304.jpg",
+        "https://cdn.zochil.shop/5ba2e711-aafe-4922-953a-7259bfaec136.jpg"
+      ],
+      "shortDescription": "❤️Леттерингээр бичсэн \"Хайртдаа\" зориулах гоёмсог мэндчилгээнүүд❤️",
+      "description": "🎉Мэндчилгээний карт нь,\n- А6 хэмжээтэй\n- Дугтуйтай\n- Үг бичих цаастай\n🇲🇳EGUL3 Мэндчилгээ - Монгол хүнд чамд зориулав🇲🇳",
+      "options": [],
+      "isFeatured": false,
+      "isCourse": false,
+      "isCustomOrder": false,
+      "isOnSale": true,
+      "verifiedOrderCount": 12,
+      "createdAt": "2021-03-06T11:12:44.973Z",
+      "updatedAt": "2025-10-16T09:07:50.173Z"
+    }
+  ]
+}
